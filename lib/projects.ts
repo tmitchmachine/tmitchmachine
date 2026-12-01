@@ -15,9 +15,9 @@ export const SITES: Site[] = [
 ];
 
 export const REPOS: Repo[] = [
-  { name: "ironflowlive", commits: 2151, private: true },
+  { name: "ironflowlive", commits: 2155, private: true },
   { name: "heavenya", commits: 1830, private: true, apps: [{ label: "iOS", url: "https://apps.apple.com/us/app/heavenya-christian-fellowship/id1498340882" }, { label: "Android", url: "https://play.google.com/store/apps/details?id=com.faithful.heavenya" }] },
-  { name: "returnstateteam", commits: 557, private: true, website: "https://team.returnstate.com" },
+  { name: "returnstateteam", commits: 558, private: true, website: "https://team.returnstate.com" },
   { name: "genplan", commits: 529, private: true, apps: [{ label: "iOS", url: "https://apps.apple.com/us/app/genplan/id6739147626" }, { label: "Android", url: "https://play.google.com/store/apps/details?id=org.heavenya.genplan" }] },
   { name: "heavenya_webapp_next", commits: 255, private: true, website: "https://heavenya.com" },
   { name: "pinmia", commits: 186, private: true, website: "https://www.pinmia.com" },
@@ -25,7 +25,7 @@ export const REPOS: Repo[] = [
   { name: "newlivingstyle_admin", commits: 107, private: true, website: "https://admin.newlivingstyle.com" },
   { name: "heavenya_webapp_svelte", commits: 104, private: true, website: "https://events.heavenya.com" },
   { name: "teywin", commits: 101, private: true, website: "https://teywin.com" },
-  { name: "tmitchmachine", commits: 79, private: false, website: "https://tmitchmachine.com" },
+  { name: "tmitchmachine", commits: 80, private: false, website: "https://tmitchmachine.com" },
   { name: "genplan_old_2", commits: 76, private: false },
   { name: "rtt", commits: 75, private: true },
   { name: "landslide_analysis", commits: 52, private: true, website: "https://landslide-analysis-theta.vercel.app" },
@@ -41,6 +41,7 @@ export const REPOS: Repo[] = [
   { name: "gen_plan_old_1", commits: 16, private: true },
   { name: "reimagine", commits: 16, private: true, website: "https://reimagine.returnstate.com" },
   { name: "returnstatelearn", commits: 16, private: true, website: "https://learn.returnstate.com" },
+  { name: "talk-less-learn-more", commits: 15, private: false, website: "https://talk-less-learn-more.vercel.app" },
   { name: "cubstart_web", commits: 14, private: true },
   { name: "returnstateproperty", commits: 13, private: false, website: "https://returnstateproperty.vercel.app" },
   { name: "dealflow", commits: 11, private: false },
@@ -55,7 +56,6 @@ export const REPOS: Repo[] = [
   { name: "wemixmusic", commits: 7, private: true },
   { name: "aiavatar", commits: 6, private: true, website: "https://aiavatar-delta.vercel.app" },
   { name: "figma-react-blur", commits: 6, private: false, website: "https://figma-react-blur.iamelimars.vercel.app" },
-  { name: "talk-less-learn-more", commits: 5, private: false, website: "https://talk-less-learn-more.vercel.app" },
   { name: "newlivingstyle", commits: 4, private: true },
   { name: "quant_finance_decal", commits: 4, private: false },
   { name: "david", commits: 3, private: true },
