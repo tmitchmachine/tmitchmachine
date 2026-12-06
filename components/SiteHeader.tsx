@@ -10,7 +10,8 @@ export const NAV_LINKS = [
   { href: "./home", label: "01 : Home" },
   // Services page is hidden (app/(site)/_services). Restore this link and the numbering to bring it back.
   // { href: "./services", label: "02 : Services" },
-  { href: "./highlights", label: "02 : Highlights" },
+  // Highlights page is hidden (app/(site)/_highlights). Restore this link and the numbering to bring it back.
+  // { href: "./highlights", label: "02 : Highlights" },
   { href: "./about", label: "03 : About" },
   { href: "./contact", label: "04 : Contact" },
   { href: "https://ventures.tmitchmachine.com", label: "05 : Ventures" },

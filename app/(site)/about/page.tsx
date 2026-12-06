@@ -14,10 +14,6 @@ export default function AboutPage() {
                     <div className="col-xs-12 col-md-12">
                       <h3>T Mitch Machine</h3>
                       <p>Hi! My name is Travis Mitchell. I&apos;m a college student researcher, and I build and ship software.</p>
-                      <p>
-                        I&apos;ve launched the Heavenya and GenPlan apps on iOS and Android, built Pinmia and Reimagine on
-                        the web, and built the store tools behind New Living Style and Teywin.
-                      </p>
                       {/* Services page hidden:
                       <p>
                         I take on fixed-price builds for founders and small businesses. See{" "}
