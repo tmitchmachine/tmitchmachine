@@ -16,10 +16,20 @@ export default function HomePage() {
                       {" "}
                       <span>I'm a College Student Researcher</span>
                       {" "}
+                      <span>I build and launch apps in two weeks</span>
+                      {" "}
                     </span>
                     {" "}
                     <span id="typed"></span>
                   </h1>
+                  <p style={{ marginTop: 28 }}>
+                    <a
+                      href="./services"
+                      style={{ display: "inline-block", padding: "12px 22px", border: "1px solid #fff", color: "#fff", fontWeight: 700, background: "rgba(0, 0, 0, 0.6)" }}
+                    >
+                      Hire me: services and prices
+                    </a>
+                  </p>
                 </div>
               </div>
             </div>

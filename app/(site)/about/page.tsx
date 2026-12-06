@@ -13,9 +13,15 @@ export default function AboutPage() {
                   <div className="row">
                     <div className="col-xs-12 col-md-12">
                       <h3>T Mitch Machine</h3>
-                      <p>Hi! My name is Travis Mitchell, and I'm currently a college student researcher.</p>
-                      <p></p>
-                      <p>Feel free to reach out for a collaboration opportunity!</p>
+                      <p>Hi! My name is Travis Mitchell. I&apos;m a college student researcher, and I build and ship software.</p>
+                      <p>
+                        I&apos;ve launched the Heavenya and GenPlan apps on iOS and Android, built Pinmia and Reimagine on
+                        the web, and built the store tools behind New Living Style and Teywin.
+                      </p>
+                      <p>
+                        I take on fixed-price builds for founders and small businesses. See{" "}
+                        <a href="./services">services and prices</a>, or reach out for a collaboration.
+                      </p>
                     </div>
                   </div>
                 </div>

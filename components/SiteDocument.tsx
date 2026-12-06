@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import SiteScripts from "./SiteScripts";
 import { SiteBorders, SiteHeader } from "./SiteHeader";
 
 export const siteMetadata: Metadata = {
   title: "T Mitch Machine",
-  description: "description",
+  description:
+    "Travis Mitchell builds and launches web and mobile apps for founders and small businesses: fixed-price MVPs, Stripe payments, AI features and Shopify tools.",
   authors: [{ name: "Mashup templates have been developped by Orson.io team" }],
   other: { google: "notranslate", "msapplication-tap-highlight": "no" },
   icons: {
@@ -38,6 +40,7 @@ export default function SiteDocument({
         <SiteHeader variant={navVariant} />
         {children}
         <SiteScripts init={init} />
+        <Analytics />
       </body>
     </html>
   );

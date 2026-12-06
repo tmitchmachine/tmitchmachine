@@ -8,13 +8,14 @@ import { usePathname } from "next/navigation";
 
 export const NAV_LINKS = [
   { href: "./home", label: "01 : Home" },
-  { href: "./highlights", label: "02 : Highlights" },
-  { href: "./about", label: "03 : About" },
-  { href: "./contact", label: "04 : Contact" },
-  { href: "https://ventures.tmitchmachine.com", label: "05 : Ventures" },
-  { href: "./projects", label: "06 : Projects" },
-  { href: "./media", label: "07 : Media" },
-  { href: "https://music.tmitchmachine.com", label: "08 : Music" },
+  { href: "./services", label: "02 : Services" },
+  { href: "./highlights", label: "03 : Highlights" },
+  { href: "./about", label: "04 : About" },
+  { href: "./contact", label: "05 : Contact" },
+  { href: "https://ventures.tmitchmachine.com", label: "06 : Ventures" },
+  { href: "./projects", label: "07 : Projects" },
+  { href: "./media", label: "08 : Media" },
+  { href: "https://music.tmitchmachine.com", label: "09 : Music" },
 ];
 
 type SubNavLink = { href: string; label: string; active?: boolean };
