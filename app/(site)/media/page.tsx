@@ -7,7 +7,7 @@ export default function MediaPage() {
           <div className="row">
             <div className="col-sm-8 col-sm-offset-2 section-container-spacer">
               <div className="text-center">
-                <h1 className="h2">08 : Media</h1>
+                <h1 className="h2">07 : Media</h1>
                 <p>Connect with Travis Mitchell across social channels.</p>
               </div>
             </div>

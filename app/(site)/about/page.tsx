@@ -18,10 +18,13 @@ export default function AboutPage() {
                         I&apos;ve launched the Heavenya and GenPlan apps on iOS and Android, built Pinmia and Reimagine on
                         the web, and built the store tools behind New Living Style and Teywin.
                       </p>
+                      {/* Services page hidden:
                       <p>
                         I take on fixed-price builds for founders and small businesses. See{" "}
                         <a href="./services">services and prices</a>, or reach out for a collaboration.
                       </p>
+                      */}
+                      <p>Feel free to reach out for a collaboration opportunity!</p>
                     </div>
                   </div>
                 </div>

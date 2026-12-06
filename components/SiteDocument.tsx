@@ -6,7 +6,7 @@ import { SiteBorders, SiteHeader } from "./SiteHeader";
 export const siteMetadata: Metadata = {
   title: "T Mitch Machine",
   description:
-    "Travis Mitchell builds and launches web and mobile apps for founders and small businesses: fixed-price MVPs, Stripe payments, AI features and Shopify tools.",
+    "Travis Mitchell: college student researcher, and the apps, sites and deals he has worked on.",
   authors: [{ name: "Mashup templates have been developped by Orson.io team" }],
   other: { google: "notranslate", "msapplication-tap-highlight": "no" },
   icons: {

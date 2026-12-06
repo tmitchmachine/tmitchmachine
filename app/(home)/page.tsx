@@ -16,12 +16,13 @@ export default function HomePage() {
                       {" "}
                       <span>I'm a College Student Researcher</span>
                       {" "}
-                      <span>I build and launch apps in two weeks</span>
+                      {/* <span>I build and launch apps in two weeks</span> */}
                       {" "}
                     </span>
                     {" "}
                     <span id="typed"></span>
                   </h1>
+                  {/* Services page hidden:
                   <p style={{ marginTop: 28 }}>
                     <a
                       href="./services"
@@ -30,6 +31,7 @@ export default function HomePage() {
                       Hire me: services and prices
                     </a>
                   </p>
+                  */}
                 </div>
               </div>
             </div>

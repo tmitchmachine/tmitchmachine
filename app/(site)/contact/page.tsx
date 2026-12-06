@@ -6,10 +6,12 @@ export default function ContactPage() {
           <div className="row">
             <div className="col-xs-12">
               <div className="section-container-spacer text-center">
-                <h1 className="h2">05 : Contact</h1>
+                <h1 className="h2">04 : Contact</h1>
+                {/* Services page hidden:
                 <p>
                   Want something built? See <a href="./services">services and prices</a>, or reach me directly below.
                 </p>
+                */}
               </div>
               {" "}
               <li>
