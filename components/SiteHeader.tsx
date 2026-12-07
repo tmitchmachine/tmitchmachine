@@ -14,10 +14,11 @@ export const NAV_LINKS = [
   // { href: "./highlights", label: "02 : Highlights" },
   { href: "./about", label: "03 : About" },
   { href: "./contact", label: "04 : Contact" },
-  { href: "https://ventures.tmitchmachine.com", label: "05 : Ventures" },
+  // Ventures link is hidden. Restore this line to bring it back.
+  // { href: "https://ventures.tmitchmachine.com", label: "05 : Ventures" },
   { href: "./projects", label: "06 : Projects" },
   { href: "./media", label: "07 : Media" },
-  { href: "https://music.tmitchmachine.com", label: "08 : Music" },
+  { href: "./music", label: "08 : Music" },
 ];
 
 type SubNavLink = { href: string; label: string; active?: boolean };
