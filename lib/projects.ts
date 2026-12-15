@@ -2,14 +2,14 @@
 // `website` is the repo's live site (repos without one render as plain text);
 // `apps` are app-store links shown as tags after the commit count.
 
-export type Site = { name: string; url: string; tag: string };
+export type Site = { name: string; url: string; tag: string; apps?: AppLink[] };
 export type AppLink = { label: string; url: string };
 export type Repo = { name: string; commits: number; private: boolean; website?: string; apps?: AppLink[] };
 
 export const SITES: Site[] = [
   { name: "New Living Style", url: "https://newlivingstyle.com", tag: "Shopify" },
   { name: "Starby", url: "https://sites.google.com/view/starby1/home", tag: "Google Sites" },
-  { name: "Music is Vivid", url: "https://musicisvivid.com/", tag: "Offshore developed" },
+  { name: "Music is Vivid", url: "https://musicisvivid.com/", tag: "Offshore developed", apps: [{ label: "iOS", url: "https://apps.apple.com/us/app/music-is-vivid/id1489035451" }] },
   { name: "Smart Size ADU", url: "https://www.smartsizeadu.com/", tag: "ClickFunnels" },
 ];
 

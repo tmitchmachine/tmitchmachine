@@ -45,13 +45,18 @@ export default function ProjectsPage() {
                   </li>
                 ))}
               </ol>
-              <h3>Sites</h3>
+              <h3>Additional</h3>
               <ul className="list-unstyled projects-list">
                 {SITES.map((site) => (
                   <li key={site.url}>
                     <a href={site.url} target="_blank" rel="noopener">
                       {site.name}
                     </a>{" "}
+                    {site.apps?.map((app) => (
+                      <a key={app.url} className="project-tag" href={app.url} target="_blank" rel="noopener">
+                        {app.label}
+                      </a>
+                    ))}
                     <span className="project-tag">{site.tag}</span>
                   </li>
                 ))}
