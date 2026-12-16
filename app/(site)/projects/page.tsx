@@ -15,7 +15,7 @@ export default function ProjectsPage() {
             <div className="col-sm-8 col-sm-offset-2 section-container-spacer">
               <div className="text-center">
                 <h1 className="h2">06 : Projects</h1>
-                <p>Code I&apos;ve built, plus additional projects.</p>
+                <p>My repositories.</p>
               </div>
             </div>
             <div className="col-sm-8 col-sm-offset-2">
