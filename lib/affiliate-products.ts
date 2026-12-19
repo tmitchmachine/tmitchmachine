@@ -1,23 +1,64 @@
-// Shopping / affiliate product lists for the private /affiliate-products page.
-// Amounts come from trailing numbers on the source shopping list (e.g. "Hummus 2").
+// Private /affiliate-products reference. Shopping rows keep a quantity when the
+// source list had one. Longer notes from the same doc live in affiliate-doc.ts.
+
+export type ProductLink = {
+  label: string;
+  url: string;
+};
 
 export type AffiliateProduct = {
   name: string;
   /** Preferred quantity when noted on the list; omit when unspecified. */
   amount?: string;
+  /** Product URLs from the source doc. The first one is the main link. */
+  links?: ProductLink[];
+};
+
+export type ListItem = string | { text: string; href: string; more?: ProductLink[] };
+
+export type TableCell = string | { text: string; href: string; more?: ProductLink[] };
+
+export type RecipeBlock = {
+  title: string;
+  intro?: string;
+  ingredients?: string[];
+  steps?: string[];
+  note?: string;
+};
+
+export type Block =
+  | { type: "list"; items: ListItem[] }
+  | { type: "paragraphs"; text: string[] }
+  | { type: "subhead"; text: string }
+  | { type: "table"; headers: string[]; rows: TableCell[][] }
+  | { type: "recipe"; recipe: RecipeBlock };
+
+export type DocProductLink = {
+  name: string;
+  links: ProductLink[];
 };
 
 export type AffiliateSection = {
   id: string;
   title: string;
-  products: AffiliateProduct[];
+  intro?: string;
+  products?: AffiliateProduct[];
+  blocks?: Block[];
+  /** Doc links that belong in the prose or lists of this section. */
+  textLinks?: DocProductLink[];
 };
+
+export function sectionProducts(section: AffiliateSection): AffiliateProduct[] {
+  return section.products ?? [];
+}
+
+import { AFTER_STORE_SECTIONS, BEFORE_STORE_SECTIONS } from "./affiliate-doc";
 
 function p(name: string, amount?: string): AffiliateProduct {
   return amount ? { name, amount } : { name };
 }
 
-export const AFFILIATE_SECTIONS: AffiliateSection[] = [
+const SHOPPING_AND_STORES: AffiliateSection[] = [
   {
     id: "shopping",
     title: "Shopping List",
@@ -154,6 +195,7 @@ export const AFFILIATE_SECTIONS: AffiliateSection[] = [
   {
     id: "trader-joes",
     title: "Trader Joe's",
+    intro: "Aim for organic.",
     products: [
       p("Jicama Wraps"),
       p("Kidney Beans"),
@@ -213,7 +255,9 @@ export const AFFILIATE_SECTIONS: AffiliateSection[] = [
   {
     id: "whole-foods",
     title: "Whole Foods",
-    products: [p("Matcha or protein powder (daily water mix)")],
+    products: [
+      p("Matcha or another protein powder bag for water everyday, with a new healthy mix to add to water"),
+    ],
   },
   {
     id: "extra",
@@ -221,17 +265,41 @@ export const AFFILIATE_SECTIONS: AffiliateSection[] = [
     products: [
       p("Chobani Probiotic Tea Drink"),
       p("Lifeway Probiotic Oat Milk"),
-      p("Casa Giulia Black Cherry Jam"),
+      p("Casa"),
       p("Kale"),
       p("Oats"),
       p("Pomegranates"),
+      p("Casa Giulia Black Cherry Jam"),
       p("Black Pepper"),
       p("Off the Eaten Path Chips"),
+      p("Turkey — organic, no nitrates, no hormones, no antibiotics, not cornfed"),
+      p("Chicken"),
+      p("Fish"),
       p("Edamame (organic)"),
+      p("Carrots"),
+      p("Vegetables"),
+      p("Fruits"),
+      p("Avocado"),
+      p("Nuts"),
+      p("Seeds"),
+      p("Beans"),
+      p("Sweet Potatoes"),
       p("Quinoa"),
-      p("Amy's Split Pea Soup"),
-      p("Brown & Red Rice with Chia, Kale, Flaxseed"),
+      p("Amy's Split Pea Soup — 20 Ile in Safeway"),
+      p("Brown & Red Rice with Chia and Kale, also with flaxseed"),
+      p("Rice"),
       p("Non-grain Pasta"),
+    ],
+    blocks: [
+      {
+        type: "list",
+        items: [
+          "Only organic fruits",
+          "Look for the green (dark green)",
+          "No raw vegetables",
+          "Cooked greens only",
+        ],
+      },
     ],
   },
   {
@@ -245,13 +313,88 @@ export const AFFILIATE_SECTIONS: AffiliateSection[] = [
   },
 ];
 
+const RAW_SECTIONS: AffiliateSection[] = [
+  SHOPPING_AND_STORES[0],
+  SHOPPING_AND_STORES[1],
+  ...BEFORE_STORE_SECTIONS,
+  ...SHOPPING_AND_STORES.slice(2, 6),
+  ...AFTER_STORE_SECTIONS,
+  SHOPPING_AND_STORES[6],
+];
+
+import docLinksJson from "./affiliate-urls.json";
+
+const DOC_LINKS = docLinksJson as Record<string, DocProductLink[]>;
+
+function cleanDocLinks(items: DocProductLink[]): DocProductLink[] {
+  const primaryUrls = new Set(items.map((item) => item.links[0]?.url));
+  return items.map((item) => {
+    const own = item.links[0]?.url;
+    const links = item.links
+      .map((link) => ({ ...link, url: link.url.replace(/\s+/g, "") }))
+      .filter((link, index, all) => all.findIndex((other) => other.url === link.url) === index)
+      .filter((link) => link.url === own || !primaryUrls.has(link.url));
+    return { ...item, links };
+  });
+}
+
+const LINKS_BY_SECTION: Record<string, DocProductLink[]> = {};
+for (const [id, items] of Object.entries(DOC_LINKS)) {
+  const sectionId = id === "breakfast" || id === "lunch" || id === "dinner" ? "meals" : id;
+  LINKS_BY_SECTION[sectionId] = [...(LINKS_BY_SECTION[sectionId] ?? []), ...cleanDocLinks(items)];
+}
+
+function attachDocLinks(section: AffiliateSection): AffiliateSection {
+  const links = LINKS_BY_SECTION[section.id];
+  if (!links?.length) return section;
+
+  if (section.products && section.products.length === links.length) {
+    return {
+      ...section,
+      products: section.products.map((product, index) => ({ ...product, links: links[index].links })),
+    };
+  }
+
+  const tableIndex = section.blocks?.findIndex(
+    (block) => block.type === "table" && block.rows.length === links.length,
+  );
+  if (section.blocks && tableIndex !== undefined && tableIndex >= 0) {
+    return {
+      ...section,
+      blocks: section.blocks.map((block, index) => {
+        if (index !== tableIndex || block.type !== "table") return block;
+        return {
+          ...block,
+          rows: block.rows.map((row, rowIndex) => {
+            const [first, ...rest] = row;
+            const text = typeof first === "string" ? first : first.text;
+            const [primary, ...more] = links[rowIndex].links;
+            return [{ text, href: primary.url, more }, ...rest];
+          }),
+        };
+      }),
+    };
+  }
+
+  return { ...section, textLinks: links };
+}
+
+export const AFFILIATE_SECTIONS: AffiliateSection[] = RAW_SECTIONS.map(attachDocLinks);
+
+export function countDocUrls(): number {
+  return Object.values(DOC_LINKS).reduce(
+    (total, items) => total + items.reduce((sum, item) => sum + item.links.length, 0),
+    0,
+  );
+}
+
 export function countAffiliateProducts(sections: AffiliateSection[] = AFFILIATE_SECTIONS): number {
-  return sections.reduce((total, section) => total + section.products.length, 0);
+  return sections.reduce((total, section) => total + sectionProducts(section).length, 0);
 }
 
 export function countProductsWithAmount(sections: AffiliateSection[] = AFFILIATE_SECTIONS): number {
   return sections.reduce(
-    (total, section) => total + section.products.filter((product) => product.amount).length,
+    (total, section) => total + sectionProducts(section).filter((product) => product.amount).length,
     0,
   );
 }

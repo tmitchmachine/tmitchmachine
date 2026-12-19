@@ -1,0 +1,2951 @@
+{
+  "shopping": [
+    {
+      "name": "Alfredo",
+      "links": [
+        {
+          "label": "Alfredo",
+          "url": "https://www.amazon.com/Primal-Kitchen-Dairy-Alfredo-Friendly/dp/B07WSG64MN/ref=mp_s_a_1_3?dchild=1&keywords=primal+kitchen+garlic+alfredo+sauce&qid=1589239796&sprefix=primal+kitchen+garlic+al&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Almond Butter",
+      "links": [
+        {
+          "label": "Almond Butter",
+          "url": "https://www.amazon.com/dp/B07Q61TP9X?pd_rd_i=B07QBSWNFN&pd_rd_w=qniKp&pf_rd_p=51cf0d17-50cf-4c89-b1a7-606703cfac11&pd_rd_wg=T1UsQ&pf_rd_r=PEGBH35AC0AQ4SP56VS2&pd_rd_r=3ae0387e-7dae-4390-b0ec-e7d404305be9&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Almond Flour Tortilla",
+      "links": [
+        {
+          "label": "Almond Flour Tortilla",
+          "url": "https://www.amazon.com/Siete-Almond-Flour-Amazing-Tortillas/dp/B0774RX9LY/ref=sr_1_5_f3_0o_wf?crid=18YEC85RO49YH&keywords=almond+paleo+flour+tortilla&qid=1666886303&sprefix=almond+paleo+flour+tortilll,aps,191&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Almond Milk",
+      "links": [
+        {
+          "label": "Almond Milk",
+          "url": "https://www.amazon.com/Pacific-Foods-Unsweetened-Original-Plant-Based/dp/B0032CJ40U/ref=mp_s_a_1_3?dchild=1&keywords=organic+almond+milk&qid=1634927437&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Almonds",
+      "links": [
+        {
+          "label": "Almonds",
+          "url": "https://www.amazon.com/Braga-Organic-Farms-Almonds-Natural/dp/B004OE2NUS/ref=mp_s_a_1_17?dchild=1&keywords=almonds+organic&qid=1615132584&sr=8-17"
+        }
+      ]
+    },
+    {
+      "name": "Arugula",
+      "links": [
+        {
+          "label": "Arugula",
+          "url": "https://www.amazon.com/365-Everyday-Value-Organic-Arugula/dp/B07PFF27D1/ref=sr_1_2_0o_wf?dchild=1&keywords=arugula&qid=1607190654&sr=8-2"
+        }
+      ]
+    },
+    {
+      "name": "Avocado",
+      "links": [
+        {
+          "label": "Avocado",
+          "url": "https://www.amazon.com/365-Everyday-Value-Organic-Avocados/dp/B07Y45LLLJ/ref=sr_1_2_0g_fs?dchild=1&keywords=organic+avocado&qid=1607188826&s=grocery&sr=1-2"
+        }
+      ]
+    },
+    {
+      "name": "Avocado Oil",
+      "links": [
+        {
+          "label": "Avocado Oil",
+          "url": "https://www.amazon.com/Chosen-Foods-100-Pure-Avocado/dp/B00K4QF4HO/ref=sr_1_4?crid=GD9S2UXGSE9P&keywords=avocado+oil&qid=1554916909&s=grocery&sprefix=avo,aps,375&sr=1-4"
+        }
+      ]
+    },
+    {
+      "name": "Wheatgrass Pineapple Drink",
+      "links": [
+        {
+          "label": "Wheatgrass Pineapple Drink",
+          "url": "https://www.amazon.com/Garden-Flavor-Organic-Wheatgrass-Pineapple/dp/B07NV61MFW/ref=mp_s_a_1_1_sspa?crid=2GAX0PITLKOPT&dib=eyJ2IjoiMSJ9.fV8T-a3BzXgCFTuekAvvqkqFr_5548cVjW49zM8RQh8587jygfeWqQMaTwRbm2yMUjdSzF-RgYbdgaFhpNTfkab1zqmioahNkVZeqOwIyXJQbp2_kNc7utycbaUPJ9WImQcWt0hng1v1TP9ojU-3xu1ul1ktdAcW6Ovukb-x4B2CynbkBUveyER5lMrj4SgGhr1SDuHNJuj7QOFVuswj5g.jahECC_3VRQzYTXdwG1afjPRv4g_KtGtaC3OwHlgb6Y&dib_tag=se&keywords=wheatgrass+pineapple&qid=1708493902&sprefix=wheatgrass+pineapple+,aps,204&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9waG9uZV9zZWFyY2hfYXRm&psc=1"
+        }
+      ]
+    },
+    {
+      "name": "Good Belly Probiotic Drink",
+      "links": [
+        {
+          "label": "Good Belly Probiotic Drink",
+          "url": "https://www.amazon.com/Goodbelly-Billion-Probiotics-Raspberry-Blackberry/dp/B07SB1P15W/ref=mp_s_a_1_7?crid=1IP6FXNFPLWZI&dib=eyJ2IjoiMSJ9.OUYdNc3XOk9xdX4ZW3zOKB2nUFjFE2MtHZCgLgtZ5NeBqD3IxBtj1XvuxTOaXNktFczRJheKHgIYPB0H3Yx4L576bHBGiQQBUxmb_1idMxbxtwzFaDhZ2syuoGeWkJTCMS4sQcZqffXjIOWJ8NNKmv1_0_b-zcwepSG6EFSDNxKzqSWN6y6J6QWYyi7burRHDqhGz8jaUegcEfBv6vuBTA.SzrFuCopPeYy28typmZQ53LO2hV4i6f34BN0ove2zzY&dib_tag=se&keywords=good+belly+probiotic+drink&qid=1708041707&sprefix=good+belly+probiotic+drink,aps,229&sr=8-7&th=1&psc=1"
+        }
+      ]
+    },
+    {
+      "name": "Basil Pesto Packets",
+      "links": [
+        {
+          "label": "Basil Pesto Packets",
+          "url": "https://www.amazon.com/Simply-Organic-Sweet-Seasoning-Certified/dp/B015REI1MW/ref=sr_1_2?dchild=1&keywords=basil+pesto+organic&qid=1619815899&sr=8-2"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Simply-Organic-Basil-54-oz/dp/B00MIJXSH8/ref=sxin_17_fs_mwb_ap_sira_0o_fs?almBrandId=QW1hem9uIEZyZXNo&cv_ct_cx=basil&dchild=1&fpw=alm&keywords=basil&pd_rd_i=B00MIJXSH8&pd_rd_r=a83fe657-4ba1-4088-bf7e-dc6e1fd693c0&pd_rd_w=ASR4h&pd_rd_wg=9MGm4&pf_rd_p=99c15556-7100-41e6-9e86-c6fb29666f54&pf_rd_r=2P09KX6YBCR3Z45SKA6G&qid=1619834144&sr=1-2-fcf12097-87d4-48c4-b096-eb8b2bba81c9"
+        }
+      ]
+    },
+    {
+      "name": "Bean Chips",
+      "links": [
+        {
+          "label": "Bean Chips",
+          "url": "https://www.amazon.com/Beanfields-Chips-Protein-Fiber-Gluten/dp/B07MF3GCR9/ref=mp_s_a_1_8?dchild=1&keywords=bean+chips+from+beanfields+pico+de+gallo&qid=1619828528&sr=8-8"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Beanfields-Chips-Protein-Flavor-Variety/dp/B07V58LM8R/ref=mp_s_a_1_4?dchild=1&keywords=beanfields+bean+chips&qid=1619830499&sprefix=beanfield&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Beef Bone Broth",
+      "links": [
+        {
+          "label": "Beef Bone Broth",
+          "url": "https://www.amazon.com/dp/B08BV42X14/ref=sspa_dk_detail_3?psc=1&pd_rd_i=B08BV42X14&pd_rd_w=WI4AL&pf_rd_p=7d37a48b-2b1a-4373-8c1a-bdcc5da66be9&pd_rd_wg=8IIye&pf_rd_r=RPDRS4QS64MG7JDZ6NRA&pd_rd_r=30234f9c-871e-47b3-9231-83e666e5ed8c&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzS1haTVpXMUNLMFhNJmVuY3J5cHRlZElkPUEwNTk2NzQ1M1EwNlNZQklFT1pOTyZlbmNyeXB0ZWRBZElkPUEwMzE4MjM1MzRTV0ozVUgxVldJRiZ3aWRnZXROYW1lPXNwX2RldGFpbCZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU="
+        }
+      ]
+    },
+    {
+      "name": "Beans",
+      "links": [
+        {
+          "label": "Beans",
+          "url": "https://www.amazon.com/Goya-Foods-Organic-Black-Beans/dp/B06XCJ4C1N/ref=sr_1_14?dchild=1&keywords=beans+organic&qid=1619815777&sr=8-14"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/365-Everyday-Value-Organic-Kidney/dp/B074H5QQ61/ref=mp_s_a_1_4_0o_wf?dchild=1&keywords=organic+kidney+beans&qid=1619836262&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Berry Fit",
+      "links": [
+        {
+          "label": "Berry Fit",
+          "url": "https://www.amazon.com/Berri-Fit-Alternative-Plant-Based-Electrolytes/dp/B074MM87PF?ref_=ast_sto_dp"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Berri-Fit-Alternative-Plant-Based-Electrolytes/dp/B088FYXKGZ"
+        },
+        {
+          "label": "3",
+          "url": "https://www.amazon.com/Berri-Fit-Alternative-Plant-Based-Electrolytes/dp/B07HCNQQW7?ref_=ast_sto_dp"
+        }
+      ]
+    },
+    {
+      "name": "Bread",
+      "links": [
+        {
+          "label": "Bread",
+          "url": "https://www.amazon.com/Base-Culture-Keto-Buns-Ounce/dp/B09MQY3GJM/ref=mp_s_a_1_2?crid=3VY78SE5QZRUG&keywords=base+culture+buns&qid=1662518805&sprefix=base+cukture+buns,aps,108&sr=8-2"
+        },
+        {
+          "label": "1",
+          "url": "https://www.amazon.com/CANYON-BAKEHOUSE-Bread-Grain-Gluten/dp/B005AQLZWG/ref=mp_s_a_1_5_0o_wf?dchild=1&keywords=canyon+house+bread&qid=1619832763&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Brown Rice Thin Stackers",
+      "links": [
+        {
+          "label": "Brown Rice Thin Stackers",
+          "url": "https://www.amazon.com/Lundberg-Stackers-Brown-Ounce-Organic/dp/B07MHY2JL3/ref=mp_s_a_1_9?dchild=1&keywords=brown+rice+crackers&qid=1631545351&sr=8-9"
+        }
+      ]
+    },
+    {
+      "name": "Bananas",
+      "links": [
+        {
+          "label": "Bananas",
+          "url": "https://www.amazon.com/Dole-Organic-Bananas-Bag/dp/B07ZLF9G83/ref=mp_s_a_1_4_0o_fs?dchild=1&keywords=bannans&qid=1619837721&sprefix=banna&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Blackberries",
+      "links": [
+        {
+          "label": "Blackberries",
+          "url": "https://www.amazon.com/produce-aisle-040-01021-Organic-Blackberries/dp/B00E3JM7UU/ref=mp_s_a_1_22_0o_fs?dchild=1&keywords=organic+grapes&qid=1619837661&sr=8-22"
+        }
+      ]
+    },
+    {
+      "name": "Blueberries",
+      "links": [
+        {
+          "label": "Blueberries",
+          "url": "https://www.amazon.com/produce-aisle-112042-Organic-Blueberries/dp/B077N7TR5G/ref=sr_1_6_0g_fs?dchild=1&keywords=blueberries&qid=1607188408&s=grocery&sr=1-6"
+        }
+      ]
+    },
+    {
+      "name": "Brazil nuts",
+      "links": [
+        {
+          "label": "Brazil nuts",
+          "url": "https://www.amazon.com/gp/product/B00CJDX558/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1"
+        }
+      ]
+    },
+    {
+      "name": "Butternut Squash Soup",
+      "links": [
+        {
+          "label": "Butternut Squash Soup",
+          "url": "https://www.amazon.com/Kettle-Fire-Butternut-Squash-Soup/dp/B07CH194FC/ref=mp_s_a_1_3?dchild=1&keywords=butternut+squash+soup+kettle&qid=1615085107&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Carrots",
+      "links": [
+        {
+          "label": "Carrots",
+          "url": "https://www.amazon.com/365-Everyday-Value-Organic-Carrots/dp/B078J13FYQ/ref=sxin_9_fs_dsk_ap_sira_0o_fs?cv_ct_cx=organic+carrots&dchild=1&keywords=organic+carrots&pd_rd_i=B078J13FYQ&pd_rd_r=29a5a345-b104-4d46-9554-90784c3d1c52&pd_rd_w=hw3WQ&pd_rd_wg=v5bfc&pf_rd_p=ca506bc2-fe3b-4710-a728-841062aa7446&pf_rd_r=N3YN3VS3B1DXKTDR82AN&qid=1607187488&sr=1-2-de796a8d-a42f-4211-bede-243b78faef8a"
+        }
+      ]
+    },
+    {
+      "name": "Chicken",
+      "links": [
+        {
+          "label": "Chicken",
+          "url": "https://www.amazon.com/Just-BARE-Chicken-Boneless-Skinless/dp/B01GOBLT5I/ref=sr_1_12_0g_fs?dchild=1&keywords=organic+salmon&qid=1607189397&s=grocery&sr=1-12"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Everyday-Chicken-Boneless-Skinless-Organic/dp/B0787XL75D/ref=mp_s_a_1_8_0o_wf?dchild=1&keywords=chicken&qid=1619838163&sr=8-8"
+        },
+        {
+          "label": "3",
+          "url": "https://www.amazon.com/Marys-Chicken-Whole-Organic-0-75-1lb/dp/B079MFY34H/ref=mp_s_a_1_11_0o_wf?dchild=1&keywords=rosemary+chicken+organic&qid=1619836331&sr=8-11"
+        }
+      ]
+    },
+    {
+      "name": "Coconut Chips",
+      "links": [
+        {
+          "label": "Coconut Chips",
+          "url": "https://www.amazon.com/Organic-Coconut-Chips-Unsweetened-Ounce/dp/B07PHMMNWR/ref=sr_1_14?dchild=1&keywords=organic+coconut+chips&qid=1619815944&sr=8-14"
+        }
+      ]
+    },
+    {
+      "name": "Coconut Oil",
+      "links": [
+        {
+          "label": "Coconut Oil",
+          "url": "https://www.amazon.com/Dr-Bronners-Virgin-Coconut-Oil/dp/B00CQ7TNDK/ref=sr_1_2_0o_wf?almBrandId=VUZHIFdob2xlIEZvb2Rz&crid=3VZFQ013PW44G&dchild=1&fpw=alm&keywords=dr.bronners+coconut+oil&qid=1599835924&sprefix=coconut+oil+dr.bro,aps,221&sr=8-2"
+        }
+      ]
+    },
+    {
+      "name": "Coconut Aminos",
+      "links": [
+        {
+          "label": "Coconut Aminos",
+          "url": "https://www.amazon.com/Kevala-Organic-Coconut-Aminos-Fluid/dp/B01N766LCC/ref=mp_s_a_1_3?dchild=1&keywords=coconut+aminos&qid=1634927942&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Coconut Wraps",
+      "links": [
+        {
+          "label": "Coconut Wraps",
+          "url": "https://www.amazon.com/NUCO-Certified-ORGANIC-Turmeric-Coconut/dp/B01M6VEPH8/ref=sr_1_6?dchild=1&keywords=jicama+wraps+organic&qid=1607188723&s=grocery&sr=1-6"
+        }
+      ]
+    },
+    {
+      "name": "Crackers",
+      "links": [
+        {
+          "label": "Crackers",
+          "url": "https://www.amazon.com/Simple-Mills-Crackers-Sunflower-Low-Calorie/dp/B0922SBKSX/ref=mp_s_a_1_2?crid=16YRQ3BV96Q59&keywords=simple+mills+crackers+organic&qid=1658982483&rdc=1&sprefix=simple+mills+crackers+or,aps,223&sr=8-2"
+        }
+      ]
+    },
+    {
+      "name": "Cranberries",
+      "links": [
+        {
+          "label": "Cranberries",
+          "url": "https://www.amazon.com/365-Everyday-Value-Organic-Cranberries/dp/B074H67HR9/ref=mp_s_a_1_1?almBrandId=QW1hem9uIEZyZXNo&dchild=1&fpw=alm&keywords=organic+cranberries&qid=1619834496&s=amazonfresh&sprefix=organic+cran&sr=1-1"
+        }
+      ]
+    },
+    {
+      "name": "Crepini",
+      "links": [
+        {
+          "label": "Crepini",
+          "url": "https://www.amazon.com/Crepini-Thins-Cauliflower-2-26-Ounce/dp/B0812H9JNL/ref=sr_1_5?dchild=1&keywords=crepini&qid=1610297583&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Fruit",
+      "links": [
+        {
+          "label": "Dragon Fruit",
+          "url": "https://www.amazon.com/Pitayaplus-Smoothie-Sparefruit-Organic-14/dp/B07894PJ76/ref=sr_1_2?dchild=1&keywords=frozen+dragon+fruit&qid=1619816395&sr=8-2"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Fruit Juice",
+      "links": [
+        {
+          "label": "Dragon Fruit Juice",
+          "url": "https://www.amazon.com/Sambzon-Organic-Dragon-Fruit-Juice/dp/B0CNW1P3B1/ref=mp_s_a_1_1?crid=9KBOWB7Q5BTS&dib=eyJ2IjoiMSJ9.MnsK2fZAtucQuMvC_eor4seSfsjwGAj-b1ePRFTdWhRtqsL8XkOERQko6mVoGgYix450qMNb7qJWV8mBjG_UTAvKmFrH6UtoevwoGHk4Kju6_2c8xkuE1v_8oOY78vPr9Oh0Kw3sW2nSA255eJeHp64t1MyzA3DLelevOBqs0qKKmJljRPJ69lIGOjJ50Tpwc3k98FZr3vNkzkXk3h62Ng.k-dNZptEFLHl_BEJq_zRfumJjhIcL-B0G8w4SE2oPX8&dib_tag=se&keywords=dragon+fruit+sambazon&qid=1713816329&sprefix=dragon+fruit+sambazon,aps,197&sr=8-1"
+        }
+      ]
+    },
+    {
+      "name": "Dressing",
+      "links": [
+        {
+          "label": "Dressing",
+          "url": "https://www.amazon.com/Primal-Kitchen-Dressing-Marinade-Vinaigrette/dp/B07QNZL4TZ/ref=sxts_sxwds-bia-wc-fixed1_0?cv_ct_cx=primal+kitchen&dchild=1&keywords=primal+kitchen&pd_rd_i=B07QNZL4TZ&pd_rd_r=af6434e9-9a3f-4aac-88aa-ba18c59502dc&pd_rd_w=vM5V8&pd_rd_wg=hIK92&pf_rd_p=5ec31846-0c8b-443c-817a-36d8449e3137&pf_rd_r=FGH3JNQNKGWMZWT73S5D&psc=1&qid=1619830666&sr=1-1-1591fd04-136d-468c-8940-b7976c53027d"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Primal-Kitchen-Avocado-Dressing-Marinade/dp/B07FDP6MF2/ref=mp_s_a_1_4?dchild=1&keywords=primal+kitchen&pd_rd_r=eda45f32-1474-43b8-9cb5-5e7f0219a45f&pd_rd_w=ahFua&pd_rd_wg=EYaO8&pf_rd_p=ce028c81-ed8c-425a-8404-93bf425aa8ce&pf_rd_r=Q5NR6QC6HT236Q7KV84F&qid=1619830666&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Dr Prager Burgers",
+      "links": [
+        {
+          "label": "Dr Prager Burgers",
+          "url": "https://www.amazon.com/Dr-Praegers-Veggie-Burgers-Ounces/dp/B07R74W9Z7/ref=mp_s_a_1_8?almBrandId=QW1hem9uIEZyZXNo&dchild=1&fpw=alm&keywords=dr+praegers&qid=1634927659&s=amazonfresh&sr=1-8"
+        }
+      ]
+    },
+    {
+      "name": "Eggs",
+      "links": [
+        {
+          "label": "Eggs",
+          "url": "https://www.amazon.com/365-Everyday-Value-Cage-Free-Large/dp/B074H76RNW/ref=sr_1_2_0g_wf?dchild=1&keywords=eggs&qid=1607187812&s=grocery&sr=1-2"
+        }
+      ]
+    },
+    {
+      "name": "Garlic",
+      "links": [
+        {
+          "label": "Garlic",
+          "url": "https://www.amazon.com/365-EVERYDAY-Organic-Peeled-Garlic/dp/B07XKW3VX2/ref=mp_s_a_1_10_0o_wf?dchild=1&keywords=garlic&qid=1619836103&sr=8-10"
+        }
+      ]
+    },
+    {
+      "name": "Ghee",
+      "links": [
+        {
+          "label": "Ghee",
+          "url": "https://www.amazon.com/Original-Grass-Fed-4th-Heart-Certified/dp/B01M19Z219/ref=redir_mobile_desktop?ie=UTF8&aaxitk=UuGrKXgxInPvjEX2hR5tIw&hsa_cr_id=4138341210901&ref_=sbx_be_s_sparkle_mcd_asin_0"
+        }
+      ]
+    },
+    {
+      "name": "Greek Yogurt",
+      "links": [
+        {
+          "label": "Greek Yogurt",
+          "url": "https://www.amazon.com/365-Everyday-Value-Organic-Yogurt/dp/B07MYG86VS/ref=sr_1_14_f3_0o_fs?crid=2E1RJY0D0R2UD&dib=eyJ2IjoiMSJ9.uwNbmZ6bjV3iRbBNF73B9XUDDLO93lavE5utUwIM_3JCzHg7W01hfsK-ncb9OsoqFjGZ0OE6h0yEF4rtBiwSu1lMgjwKUSYjDTf2C8Y9W5wHfnUDz0smyzB6TNJ7iU8--4I5avYYDogaiVFh1XSdMw1HyV6bJYXpvAdTPnLQITIUgOO0jHCVRkJ0UH4PYY79kModiaMgMtleGTl92lG8Aw4wUxY8JTWbCM2DT0tyOGdD9BnVXBJOMs-jZ3C8Y3_AIAxTjArmTFEb9vXAotKSURDN-mlbQkHI8TK7gaRWCDw.DrTt5EaORNay-q75K5nWChAYSIXHuNRe5dRY1iYtY7Y&dib_tag=se&keywords=chobani+organic+greek+yogurt&qid=1723494085&sprefix=chobani+organic+greek+yogurt,aps,135&sr=8-14"
+        }
+      ]
+    },
+    {
+      "name": "Green Beans",
+      "links": [
+        {
+          "label": "Green Beans",
+          "url": "https://www.amazon.com/s?k=green+peas&ref=nb_sb_noss"
+        }
+      ]
+    },
+    {
+      "name": "Granola",
+      "links": [
+        {
+          "label": "Granola",
+          "url": "https://www.thegranolagurusnacks.com/shop"
+        }
+      ]
+    },
+    {
+      "name": "Honey",
+      "links": [
+        {
+          "label": "Honey",
+          "url": "https://www.amazon.com/Nature-Nates-Unfiltered-Brazilian-Wholesome/dp/B01IR6IZZA/ref=sr_1_1?dchild=1&keywords=organic+honey&qid=1607189343&s=grocery&sr=1-1"
+        }
+      ]
+    },
+    {
+      "name": "Hummus",
+      "links": [
+        {
+          "label": "Hummus",
+          "url": "https://www.amazon.com/Kirkland-Signature-Expect-Organic-Hummus/dp/B07KSCFFCW/ref=mp_s_a_1_6?dchild=1&keywords=organic+hummus+packets&qid=1619837077&sr=8-6"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Cedars-Mediterranean-Food-Hommus-Organic/dp/B08872KSRF/ref=sr_1_18_0o_wf?dchild=1&keywords=hummus+organic&qid=1610297282&sr=8-18"
+        }
+      ]
+    },
+    {
+      "name": "Kale",
+      "links": [
+        {
+          "label": "Kale",
+          "url": "https://www.amazon.com/Organic-Lacinato-Dinosaur-Kale-Bunch/dp/B002GWNLA6/ref=sr_1_9_0g_fs?dchild=1&keywords=kale&qid=1607188359&s=grocery&sr=1-9"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/365-Everyday-Value-Organic-Chopped/dp/B07816CB93/ref=mp_s_a_1_3_0o_fs?dchild=1&keywords=kale&qid=1619828606&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Lamb",
+      "links": [
+        {
+          "label": "Lamb",
+          "url": "https://www.amazon.com/Lamb-Boneless-Zealand-Grass-Fed-Non-Gmo/dp/B07ZFWQ746/ref=sr_1_3_0o_wf?dchild=1&keywords=organic+lamb&qid=1607190585&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Lettuce",
+      "links": [
+        {
+          "label": "Lettuce",
+          "url": "https://www.amazon.com/365-Everyday-Value-Organic-Romaine/dp/B074H5J9G2/ref=mp_s_a_1_3_0o_fs?dchild=1&keywords=romaine+lettuce&qid=1619835031&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Mayo",
+      "links": [
+        {
+          "label": "Mayo",
+          "url": "https://www.amazon.com/dp/B00ZAD36ZS/?coliid=I18R5G6VJQLSVP&colid=OBD3CEMMS8JJ&ref_=lv_ov_lig_dp_it&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Nutzoo",
+      "links": [
+        {
+          "label": "Nutzoo",
+          "url": "https://www.amazon.com/Nuttzo-Organic-Crunchy-Butter-Ounce/dp/B01M06S98E/ref=sr_1_5?dchild=1&keywords=nutzo&qid=1604245100&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Oats",
+      "links": [
+        {
+          "label": "Oats",
+          "url": "https://www.amazon.com/dp/B07BRXFXCR/ref=sspa_mw_detail_0?psc=1&pd_rd_i=B07BRXFXCR&pd_rd_w=jlIgw&pf_rd_p=39d73ea5-a947-41dd-a45b-ac9dc52c5d32&pd_rd_wg=HFuRD&pf_rd_r=AK0R5806HBNC4ENKVTR8&pd_rd_r=0a31dcb9-f254-4add-826c-f4ee92e67a9c&smid=ARPQBLB95PSZY&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzMERVT1BHQk9DWkpFJmVuY3J5cHRlZElkPUEwOTg0MzkwOE9JR0VBSVJBRElNJmVuY3J5cHRlZEFkSWQ9QTAwMjY5NDYzNzE1Q09JV0hFRUtJJndpZGdldE5hbWU9c3BfcGhvbmVfZGV0YWlsX3RoZW1hdGljJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ=="
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/One-Degree-Gluten-Sprouted-Rolled/dp/B08CRZCVFD/ref=mp_s_a_1_4?crid=2RE5YUB5I131E&dchild=1&keywords=farmers+we+know+sprouted+oats&qid=1634927990&sprefix=farmers+we+know+sprouted+oa&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Oat Milk",
+      "links": [
+        {
+          "label": "Oat Milk",
+          "url": "https://www.amazon.com/gp/aw/d/B086PJTNDK/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=c296c7c7829dfd9273f9a083ee2fc8a1&hsa_cr_id=8661579880001&ref_=sbx_be_s_sparkle_lsi2m_asin_1_img&pd_rd_w=uxLmK&pf_rd_p=22aaccd3-32f1-4e8a-8b82-495782857be5&pd_rd_wg=XBwX4&pf_rd_r=461ZY660V80AE3RW6Z3F&pd_rd_r=ae7a6ca4-ce30-4e62-a6ec-8565fb4c2fb5"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Elmhurst-1925-Unsweetened-Milk-Ounce/dp/B082WHZGKM/ref=mp_s_a_1_3?crid=21K9FCHOV5KFR&keywords=oat+milk+unsweetened&qid=1642388487&sprefix=oak+milk+unsweetend,aps,161&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Pancakes",
+      "links": [
+        {
+          "label": "Pancakes",
+          "url": "https://www.amazon.com/Pamelas-Products-Gluten-Baking-Pancake/dp/B015FCGR7C/ref=mp_s_a_1_5?crid=31IS2ZTA5PP9P&keywords=pamela's+baking+and+pancake+mix&qid=1644704484&sprefix=pamelas+ba,aps,133&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Pasta",
+      "links": [
+        {
+          "label": "Pasta",
+          "url": "https://www.amazon.com/dp/B01L0E4ZBE/?coliid=I3DSYW8CK7UUBX&colid=OBD3CEMMS8JJ&psc=0&ref_=lv_ov_lig_dp_it"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/dp/B07GPSRFBY/?coliid=I35X4V6AWBYKG7&colid=OBD3CEMMS8JJ&ref_=lv_ov_lig_dp_it&th=1"
+        },
+        {
+          "label": "3",
+          "url": "https://www.amazon.com/dp/B079K3NHX5/?coliid=I2PK1US0FCW0D5&colid=OBD3CEMMS8JJ&ref_=lv_ov_lig_dp_it&th=1"
+        },
+        {
+          "label": "4",
+          "url": "https://www.amazon.com/dp/B01LW3W8RO/?coliid=I67MCMPMMQMR&colid=OBD3CEMMS8JJ&psc=0&ref_=lv_ov_lig_dp_it"
+        },
+        {
+          "label": "5",
+          "url": "https://www.amazon.com/dp/B06XNV8FT6/?coliid=I12QTEC4ALAYY1&colid=OBD3CEMMS8JJ&ref_=lv_ov_lig_dp_it&th=1"
+        },
+        {
+          "label": "6",
+          "url": "https://www.amazon.com/dp/B079BBBMM5/?coliid=I2YXPACX6TVMX6&colid=OBD3CEMMS8JJ&psc=0&ref_=lv_ov_lig_dp_it"
+        },
+        {
+          "label": "7",
+          "url": "https://www.amazon.com/dp/B079B95K4K/?coliid=I37TS1IWU5I2B6&colid=OBD3CEMMS8JJ&psc=0&ref_=lv_ov_lig_dp_it"
+        },
+        {
+          "label": "8",
+          "url": "https://www.amazon.com/dp/B0716WQG4D/?coliid=I3T8QJ7G97IWPG&colid=OBD3CEMMS8JJ&ref_=lv_ov_lig_dp_it&th=1"
+        },
+        {
+          "label": "9",
+          "url": "https://www.amazon.com/dp/B00VV8EI6M/?coliid=I4U6V84CUQC47&colid=OBD3CEMMS8JJ&ref_=lv_ov_lig_dp_it&th=1"
+        },
+        {
+          "label": "10",
+          "url": "https://www.amazon.com/dp/B01JM6M2U8/?coliid=I2EQZ312K3YID8&colid=OBD3CEMMS8JJ&ref_=lv_ov_lig_dp_it&th=1"
+        },
+        {
+          "label": "11",
+          "url": "https://www.amazon.com/dp/B0121IBUGG/?coliid=I1EP0FPVZRZ78E&colid=OBD3CEMMS8JJ&psc=0&ref_=lv_ov_lig_dp_it"
+        },
+        {
+          "label": "12",
+          "url": "https://www.amazon.com/Miracle-Noodle-Ready-Spaghetti-Style/dp/B0862Y19FX/ref=mp_s_a_1_5?dchild=1&keywords=organic+miracle+noodles&qid=1634927746&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Peaches",
+      "links": [
+        {
+          "label": "Peaches",
+          "url": "https://www.amazon.com/Peach-Yellow-Organic-1-Each/dp/B07BFBFFDG/ref=mp_s_a_1_3_0o_wf?dchild=1&keywords=organic+peaches&pd_rd_r=ba10cb9a-801f-44d2-8676-701044b05a3a&pd_rd_w=vkhwa&pd_rd_wg=VM4UD&pf_rd_p=ce028c81-ed8c-425a-8404-93bf425aa8ce&pf_rd_r=8D28KPF0BBRPFB7VZ6GE&qid=1619835944&sr=8-3"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/365-Everyday-Value-Organic-Peaches/dp/B074J5TWDV/ref=mp_s_a_1_4_0o_wf?dchild=1&keywords=organic+peaches&pd_rd_r=ba10cb9a-801f-44d2-8676-701044b05a3a&pd_rd_w=vkhwa&pd_rd_wg=VM4UD&pf_rd_p=ce028c81-ed8c-425a-8404-93bf425aa8ce&pf_rd_r=8D28KPF0BBRPFB7VZ6GE&qid=1619835944&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Pecans",
+      "links": [
+        {
+          "label": "Pecans",
+          "url": "https://www.amazon.com/gp/aw/d/B07DDMZJDM?ref=ppx_pt2_mob_b_prod_image"
+        }
+      ]
+    },
+    {
+      "name": "Peppermint",
+      "links": [
+        {
+          "label": "Peppermint",
+          "url": "https://www.amazon.com/PUR-Xylitol-Peppermint-Sugar-Free-Aspartame/dp/B07R261DYJ/ref=sr_1_40_mod_primary_new?crid=1WZBTVIEI5JHF&keywords=organic+peppermint&qid=1666721398&qu=eyJxc2MiOiI0LjQ5IiwicXNhIjoiNC43NSIsInFzcCI6IjQuNTEifQ==&sbo=RZvfv//HxDF+O5021pAnSA==&sprefix=organic+peppermin,aps,235&sr=8-40"
+        }
+      ]
+    },
+    {
+      "name": "Pesto",
+      "links": [
+        {
+          "label": "Pesto",
+          "url": "https://a.co/d/5jcet5D"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/dp/B01CUDM228/?coliid=I3CDIHXYCVD85&colid=OBD3CEMMS8JJ&psc=0&ref_=lv_ov_lig_dp_it"
+        }
+      ]
+    },
+    {
+      "name": "Pistachios",
+      "links": [
+        {
+          "label": "Pistachios",
+          "url": "https://www.amazon.com/Braga-Organic-Farms-Inshell-Pistachios/dp/B004OAITNC/ref=sr_1_3?dchild=1&keywords=pistachios+organic&qid=1610297666&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Primal Kitchen Avocado Oil, Salad Dressing, Mayo",
+      "links": [
+        {
+          "label": "Primal Kitchen Avocado Oil, Salad Dressing, Mayo",
+          "url": "https://www.amazon.com/Primal-Kitchen-Whole-Starter-Kit/dp/B01NAFXR8L/ref=sxin_12_ac_m_rm?ac_md=2-1-cHJpbWFsIGtpdGNoZW4gbWF5bw==-ac_d_rm&cv_ct_cx=primal+kitchen&dchild=1&keywords=primal+kitchen&pd_rd_i=B01NAFXR8L&pd_rd_r=3ab11e8d-2b12-4f17-a43f-141f5b70c226&pd_rd_w=8vzx6&pd_rd_wg=FGghA&pf_rd_p=baa139dd-e63d-4397-980c-c64ecd126e47&pf_rd_r=J34JDYREE895XTMQ7DZC&psc=1&qid=1589239668&sr=1-2-87203c69-9404-44ba-aa52-290406ffe53a"
+        }
+      ]
+    },
+    {
+      "name": "Probiotic Juice",
+      "links": [
+        {
+          "label": "Probiotic Juice",
+          "url": "https://www.amazon.com/Goodbelly-Billion-Probiotics-Raspberry-Blackberry/dp/B07SFB9MTR/ref=mp_s_a_1_3?crid=SK0ZX7YZB660&keywords=goodbelly+probiotics+juice&qid=1660528674&sprefix=goodbelly+probiotics+juic,aps,244&sr=8-3&th=1&psc=1"
+        }
+      ]
+    },
+    {
+      "name": "Pomegranate",
+      "links": [
+        {
+          "label": "Pomegranate",
+          "url": "https://www.amazon.com/Produce-Pomegranate-Organic-1-Each/dp/B07FZ82X4T/ref=sr_1_5_0g_wf?dchild=1&keywords=pomegranate&qid=1607188566&s=grocery&sr=1-5"
+        }
+      ]
+    },
+    {
+      "name": "Pumpkin Seeds",
+      "links": [
+        {
+          "label": "Pumpkin Seeds",
+          "url": "https://www.amazon.com/Go-Raw-Sprouted-Pumpkin-Seeds/dp/B008XS1WN0/ref=mp_s_a_1_5?crid=UQB2F9CUZ070&keywords=organic+pumpkin+seeds&qid=1644188401&sprefix=organic+punpkin+,aps,170&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Raisins",
+      "links": [
+        {
+          "label": "Raisins",
+          "url": "https://www.amazon.com/SunMaid-California-Sun-Dried-Organic-Raisins/dp/B00B7MT6YQ/ref=mp_s_a_1_8?dchild=1&keywords=raisins+organic&qid=1619828096&sprefix=organic+&sr=8-8"
+        }
+      ]
+    },
+    {
+      "name": "Raspberries",
+      "links": [
+        {
+          "label": "Raspberries",
+          "url": "https://www.amazon.com/produce-aisle-040-01040-Organic-Raspberries/dp/B0031Q80UM/ref=sr_1_3_0g_fs?dchild=1&keywords=raspberries+organic&qid=1607189945&s=grocery&sr=1-3"
+        }
+      ]
+    },
+    {
+      "name": "Rice",
+      "links": [
+        {
+          "label": "Rice",
+          "url": "https://www.amazon.com/SEEDS-CHANGE-Organic-Brown-Basmati/dp/B00IHWNBJU/ref=redir_mobile_desktop?ie=UTF8&aaxitk=je34ek27vHVzFQB3wXt71w&hsa_cr_id=4595516120201&ref_=sbx_be_s_sparkle_mcd_asin_0"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Certified-Riceberry-Sustainably-directly-community-owned/dp/B08T929B55/ref=mp_s_a_1_3?dchild=1&keywords=organic+purple+rice&qid=1634927812&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Rice Cakes",
+      "links": [
+        {
+          "label": "Rice Cakes",
+          "url": "https://www.amazon.com/Lundberg-Family-Organic-Lightly-Salted/dp/B000G7X0NQ/ref=sr_1_6?crid=3KBK76GOLZA8Z&dib=eyJ2IjoiMSJ9.lMIif4ELAKxFGUlRtPuSiYs4MQZjTr1FummSR8ulI0DmwengeSsMl-h9loOpU3T7xpVTsKSSGqfXADAgCNwHOhwaG9osvviUmOC_uSplRW9cHK5dgJFZbTJL-wk-jFJvLb38cowkHFoGniXNDuie0-jGGjBsqKLW9w0ZNpywsEjo8NbTZ5PS1qeDs4cfwS7UmrnPIwUBJAwAkDdQ8Hc-aTEg4ERPFmJDjQpCfkcaZJLmzR_lLoVsvJHzgj76dnov6paeko65gGbsLlG6ZNW0MxcBfGQqxruru1wPJOYA2yw.Ju7zPWq8iIVmVO9dqttFk_AhLA7G-8Z20XPCpq6UmF0&dib_tag=se&keywords=rice+cakes+lundberg+lightly+salted&qid=1768844799&sprefix=rice+cakes+lundberg+lightly+sa,aps,1207&sr=8-6"
+        }
+      ]
+    },
+    {
+      "name": "Salmon",
+      "links": [
+        {
+          "label": "Salmon",
+          "url": "https://www.amazon.com/Salmon-Fillet-Atlantic-Farm-Raised/dp/B079W28NJW/ref=mp_s_a_1_6_0o_wf?dchild=1&keywords=organic+salmon&qid=1619837351&sr=8-6"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Ducktrap-Kendall-Smoked-Atlantic-Pre-sliced/dp/B00LKX6PEQ/ref=mp_s_a_1_5_0o_fs?dchild=1&keywords=smoked+salmon&pd_rd_r=5d6f6693-269e-4d56-9a46-8cd1b57f2d84&pd_rd_w=U3IsL&pd_rd_wg=WbZ2r&pf_rd_p=ce028c81-ed8c-425a-8404-93bf425aa8ce&pf_rd_r=ZNMJ9CD5XW17MM2539HY&qid=1619838283&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "SauerKraut",
+      "links": [
+        {
+          "label": "SauerKraut",
+          "url": "https://www.amazon.com/Wildbrine-Kraut-Raw-Green-18/dp/B075M96F77/ref=mp_s_a_1_6_f3_0o_wf?crid=6N64ISD3M075&keywords=wildbrine+sauerkraut+organic&qid=1655225376&sprefix=sauerkraut+organic+wild,aps,198&sr=8-6"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/EDEN-FOODS-Sauerkraut-ORG-Pack/dp/B005TY2BJU/ref=mp_s_a_1_3?dchild=1&keywords=organic+sauerkraut&qid=1607294764&s=grocery&sr=1-3"
+        }
+      ]
+    },
+    {
+      "name": "Spinach",
+      "links": [
+        {
+          "label": "Spinach",
+          "url": "https://www.amazon.com/365-Everyday-Value-Organic-Spinach/dp/B074H54XMM/ref=mp_s_a_1_5_0o_wf?dchild=1&keywords=spinach&qid=1619828180&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Soup",
+      "links": [
+        {
+          "label": "Soup",
+          "url": "https://www.amazon.com/Kettle-Fire-Butternut-Squash-Soup/dp/B07CH194FC/ref=mp_s_a_1_3?dchild=1&keywords=butternut+squash+soup+kettle&qid=1615085107&sr=8-3"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Amys-Soups-Light-Sodium-Organic/dp/B000WCZN9Y/ref=mp_s_a_1_4_0o_fs_mod_primary_alm?dchild=1&keywords=amys+split+pea+soup&qid=1619836416&sbo=m6DjfpMzMLDmL8pSMKX8hw==&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Strawberries",
+      "links": [
+        {
+          "label": "Strawberries",
+          "url": "https://www.amazon.com/produce-aisle-101804-Organic-Strawberries/dp/B077N7S4YD/ref=sxin_10_fs_dsk_ap_sira?cv_ct_cx=strawberries+organic&dchild=1&keywords=strawberries+organic&pd_rd_i=B077N7S4YD&pd_rd_r=28920cc3-3af8-4895-967a-5a9ecd8f3f7d&pd_rd_w=AQDNH&pd_rd_wg=aGTUj&pf_rd_p=ca506bc2-fe3b-4710-a728-841062aa7446&pf_rd_r=YBGDCJ8920610THSZBE4&qid=1607189293&s=grocery&sr=1-1-de796a8d-a42f-4211-bede-243b78faef8a"
+        }
+      ]
+    },
+    {
+      "name": "Sweet Potato Fries",
+      "links": [
+        {
+          "label": "Sweet Potato Fries",
+          "url": "https://www.amazon.com/ALEXIA-POTATO-FRY-SSLT-15OZ/dp/B01M10VUC4/ref=mp_s_a_1_3_0o_wf?dchild=1&keywords=sweet+potato+fries+organic&qid=1619892790&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Tuna",
+      "links": [
+        {
+          "label": "Tuna",
+          "url": "https://www.amazon.com/Safe-Catch-Lowest-Mercury-Pouch/dp/B01LZE96FH/ref=mp_s_a_1_5?dchild=1&keywords=organic+tuna&qid=1615085481&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Turkey",
+      "links": [
+        {
+          "label": "Turkey",
+          "url": "https://www.amazon.com/365-Everyday-Value-Organic-Roasted/dp/B074H5GVS9/ref=sr_1_4_0g_wf?dchild=1&keywords=turkey&qid=1607187896&s=grocery&sr=1-4"
+        }
+      ]
+    },
+    {
+      "name": "Turkey Bacon",
+      "links": [
+        {
+          "label": "Turkey Bacon",
+          "url": "https://www.amazon.com/gp/product/B074VDW74R/ref=ppx_yo_dt_b_fresh_asin_image_o00?ie=UTF8&almBrandId=VUZHIFdob2xlIEZvb2Rz&fpw=alm"
+        }
+      ]
+    },
+    {
+      "name": "Water",
+      "links": [
+        {
+          "label": "Water",
+          "url": "https://www.amazon.com/Crystal-Geyser-Alpine-Spring-Gallon/dp/B000R2Z682/ref=sr_1_12_f3_0o_fs?crid=2TOD6IGYF20F0&keywords=spring+water&qid=1664655503&qu=eyJxc2MiOiI3LjAxIiwicXNhIjoiNi4xNiIsInFzcCI6IjYuMjkifQ==&sprefix=spring+water,aps,182&sr=8-12"
+        }
+      ]
+    },
+    {
+      "name": "Zen Basil",
+      "links": [
+        {
+          "label": "Zen Basil",
+          "url": "https://www.amazon.com/dp/B07C7PVBL1/ref=cm_sw_r_sms_api_i_mMlJFbYKGEZ9H"
+        }
+      ]
+    }
+  ],
+  "secondary": [
+    {
+      "name": "Apricots",
+      "links": [
+        {
+          "label": "Apricots",
+          "url": "https://www.amazon.com/365-Everyday-Value-Organic-Apricots/dp/B074HC7LF8/ref=mp_s_a_1_15_0o_wf?dchild=1&keywords=organic+nectarines&qid=1619837984&sr=8-15"
+        }
+      ]
+    },
+    {
+      "name": "Asparagus",
+      "links": [
+        {
+          "label": "Asparagus",
+          "url": "https://www.amazon.com/produce-aisle-Organic-Asparagus-Bunch/dp/B002QY5PB2/ref=mp_s_a_1_1?almBrandId=QW1hem9uIEZyZXNo&dchild=1&fpw=alm&keywords=asparagus+organic&qid=1619834430&s=amazonfresh&sprefix=asp&sr=1-1"
+        }
+      ]
+    },
+    {
+      "name": "Anise Seed",
+      "links": [
+        {
+          "label": "Anise Seed",
+          "url": "https://www.amazon.com/McCormick-Gourmet-Organic-Anise-Seed/dp/B01F5IB4TC/ref=mp_s_a_1_3?almBrandId=QW1hem9uIEZyZXNo&dchild=1&fpw=alm&keywords=organic+fennel&qid=1619834547&s=amazonfresh&sr=1-3"
+        }
+      ]
+    },
+    {
+      "name": "Beet greens",
+      "links": [
+        {
+          "label": "Beet greens",
+          "url": "https://www.amazon.com/Organic-Red-Beets-1-Bunch/dp/B000P6J2TE/ref=mp_s_a_1_11_0o_fs?dchild=1&keywords=beet+greens&qid=1619834033&sr=8-11"
+        }
+      ]
+    },
+    {
+      "name": "Bee Pollen",
+      "links": [
+        {
+          "label": "Bee Pollen",
+          "url": "https://www.amazon.com/gp/aw/d/B072W8GXP5/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=2fb80fdd7ccb914e0a2cd9e109c19a6d&hsa_cr_id=4427458000301&qid=1666720325&sr=1-1-3c6b3b04-89d4-46ee-857c-1e2f0de6a70e&ref_=sbx_be_s_sparkle_lsi2m_asin_0_rating&pd_rd_w=VHaHf&content-id=amzn1.sym.c00a5c5e-c42e-4364-9358-5196c2235828:amzn1.sym.c00a5c5e-c42e-4364-9358-5196c2235828&pf_rd_p=c00a5c5e-c42e-4364-9358-5196c2235828&pf_rd_r=67AV2X0GB9HT74KEWDKR&pd_rd_wg=vSzkx&pd_rd_r=a234d635-8b7e-4551-ac47-a15dfe166687#customerReviews"
+        }
+      ]
+    },
+    {
+      "name": "Bok Choy",
+      "links": [
+        {
+          "label": "Bok Choy",
+          "url": "https://www.amazon.com/PRODUCE-Organic-Baby-Bok-Choy/dp/B07FZ83QRZ/ref=mp_s_a_1_4_0o_wf?dchild=1&keywords=organic+bok+choy&qid=1619831254&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Broccoli",
+      "links": [
+        {
+          "label": "Broccoli",
+          "url": "https://www.amazon.com/365-Everyday-Value-Organic-Broccoli/dp/B077LF2ZMR/ref=mp_s_a_1_4_0o_fs?dchild=1&keywords=broccoli+organic&qid=1619831706&sprefix=broccoli+org&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Brussel Sprouts",
+      "links": [
+        {
+          "label": "Brussel Sprouts",
+          "url": "https://www.amazon.com/PRODUCE-Organic-Brussels-Sprouts-EA/dp/B07HK9L726/ref=mp_s_a_1_3_0o_wf?dchild=1&keywords=brussel+sprouts+organic&qid=1619832558&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Cabbage",
+      "links": [
+        {
+          "label": "Cabbage",
+          "url": "https://www.amazon.com/Organic-Green-Cabbage-One-Head/dp/B000P6H29Q/ref=mp_s_a_1_3_0o_fs?dchild=1&keywords=organic+cabbage&qid=1619833096&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Cantaloupe",
+      "links": [
+        {
+          "label": "Cantaloupe",
+          "url": "https://www.amazon.com/Davids-Garden-Seeds-Cantaloupe-Heirloom/dp/B07SHV3LKM/ref=mp_s_a_1_13?dchild=1&keywords=cantaloupe&pd_rd_r=0497e8fc-e71f-411d-89ef-1a67b9a128a6&pd_rd_w=Gkom5&pd_rd_wg=TauhY&pf_rd_p=ce028c81-ed8c-425a-8404-93bf425aa8ce&pf_rd_r=5VTCNMNP1D9CGC33AWT0&qid=1619833593&sr=8-13"
+        }
+      ]
+    },
+    {
+      "name": "Cauliflower",
+      "links": [
+        {
+          "label": "Cauliflower",
+          "url": "https://www.amazon.com/365-Everyday-Value-Organic-Cauliflower/dp/B077L639WX/ref=mp_s_a_1_4_0o_fs?dchild=1&keywords=cauliflower+organic&qid=1619831491&sprefix=cauli&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Celery",
+      "links": [
+        {
+          "label": "Celery",
+          "url": "https://www.amazon.com/365-WFM-Organic-Celery-Sticks/dp/B08B4B7RH5/ref=mp_s_a_1_4_0o_wf?dchild=1&keywords=organic+celery&qid=1619836689&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Chips",
+      "links": [
+        {
+          "label": "Chips",
+          "url": "https://www.amazon.com/Off-Eaten-Path-Sampler-Variety/dp/B07MM346S9/ref=mp_s_a_1_8?dchild=1&keywords=off+the+eaten+path+chickpea+veggie+crisps&qid=1619836916&sprefix=off+the+eaten+pat&sr=8-8"
+        }
+      ]
+    },
+    {
+      "name": "Collard Greens",
+      "links": [
+        {
+          "label": "Collard Greens",
+          "url": "https://www.amazon.com/Organic-Collard-Greens-1-Bunch/dp/B000P6H23W/ref=mp_s_a_1_1?almBrandId=QW1hem9uIEZyZXNo&dchild=1&fpw=alm&keywords=collard+greens&qid=1619834348&s=amazonfresh&sr=1-1"
+        }
+      ]
+    },
+    {
+      "name": "Dill",
+      "links": [
+        {
+          "label": "Dill",
+          "url": "https://www.amazon.com/Watkins-Organic-Dill-Weed-Ounce/dp/B07SLZK8BT/ref=mp_s_a_1_6?dchild=1&keywords=dill+organic&qid=1619831420&sprefix=dill+or&sr=8-6"
+        }
+      ]
+    },
+    {
+      "name": "Dules",
+      "links": [
+        {
+          "label": "Dules",
+          "url": "https://www.amazon.com/Dr-Cowans-Garden-Vegetable-servings/dp/B07SQC3735/ref=mp_s_a_1_9?dchild=1&keywords=sea+vegetables&qid=1619833372&sr=8-9"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Dulse-Flakes-Certified-Vegetables-COhsawast/dp/B005P0WOZE/ref=mp_s_a_1_4?dchild=1&keywords=sea+vegetables&qid=1619833372&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Fennel",
+      "links": [
+        {
+          "label": "Fennel",
+          "url": "https://www.amazon.com/produce-aisle-B00E3J6RC4-Organic-Fennel/dp/B00E3J6RC4/ref=mp_s_a_1_1?almBrandId=QW1hem9uIEZyZXNo&dchild=1&fpw=alm&keywords=organic+fennel&qid=1619834389&s=amazonfresh&sr=1-1"
+        }
+      ]
+    },
+    {
+      "name": "Grapefruit",
+      "links": [
+        {
+          "label": "Grapefruit",
+          "url": "https://www.amazon.com/Organic-Ruby-Marsh-Grapefruit-Large/dp/B000P6G148/ref=mp_s_a_1_3_0o_fs?dchild=1&keywords=organic+grapefruit&qid=1619833750&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Green Beans",
+      "links": [
+        {
+          "label": "Green Beans",
+          "url": "https://www.amazon.com/365-Everyday-Value-Organic-Green/dp/B00JQV85D8/ref=mp_s_a_1_5_0o_fs?dchild=1&keywords=green+beans+organic&qid=1619834710&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Kiwi",
+      "links": [
+        {
+          "label": "Kiwi",
+          "url": "https://www.amazon.com/Wild-River-Green-Organic-Ounce/dp/B07LFT2C9H/ref=mp_s_a_1_4_0o_wf?dchild=1&keywords=kiwi+fruit&qid=1619832628&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Lobster",
+      "links": [
+        {
+          "label": "Lobster",
+          "url": "https://www.amazon.com/Live-Maine-Lobster-Pack/dp/B004NWHFI6/ref=mp_s_a_1_3?dchild=1&keywords=organic+lobster&qid=1619837511&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Leeks",
+      "links": [
+        {
+          "label": "Leeks",
+          "url": "https://www.amazon.com/Leeks-Organic-1-Each/dp/B0787VQG58/ref=mp_s_a_1_32_0o_wf?dchild=1&keywords=organic+turnip+greens&qid=1619833034&sr=8-32"
+        }
+      ]
+    },
+    {
+      "name": "Lemon",
+      "links": [
+        {
+          "label": "Lemon",
+          "url": "https://www.amazon.com/produce-aisle-135275-Organic-Lemons/dp/B0792P6WBP/ref=mp_s_a_1_3_0o_fs?dchild=1&keywords=organic+lemons&qid=1619831826&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Lime",
+      "links": [
+        {
+          "label": "Lime",
+          "url": "https://www.amazon.com/Limes-Bag-Organic-16-Ounce/dp/B079JQ9JDM/ref=mp_s_a_1_3_0o_wf?dchild=1&keywords=organic+lines&qid=1619832251&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Sea Moss",
+      "links": [
+        {
+          "label": "Sea Moss",
+          "url": "https://www.amazon.com/Holistic-Harvested-Jamaican-Wildcrafted-Increase/dp/B07Y7V9BZZ/ref=mp_s_a_1_16?dchild=1&keywords=organic+crab&qid=1619837426&sr=8-16"
+        }
+      ]
+    },
+    {
+      "name": "Shrimp",
+      "links": [
+        {
+          "label": "Shrimp",
+          "url": "https://www.amazon.com/Fresh-Brand-Colossal-Peeled-Deveined/dp/B07ZS3ZMZ1/ref=mp_s_a_1_4_0o_fs?dchild=1&keywords=shrimp&qid=1619837559&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Squash",
+      "links": [
+        {
+          "label": "Squash",
+          "url": "https://www.amazon.com/Organic-Yellow-Squash-1-5-lb/dp/B003AYHE7U/ref=mp_s_a_1_3_0o_fs?dchild=1&keywords=summer+squash&qid=1619834810&sr=8-3"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Buttercup-Planting-Heirloom-Vegetable-Instructions/dp/B08LNZYM7L/ref=mp_s_a_1_5?dchild=1&keywords=winter+squash&qid=1619834980&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Mango",
+      "links": [
+        {
+          "label": "Mango",
+          "url": "https://www.amazon.com/produce-aisle-B001392XUC-Organic-Medium/dp/B001392XUC/ref=mp_s_a_1_3_0o_fs?dchild=1&keywords=organic+mango&qid=1619833670&sr=8-3"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Red-Mango-Organic-1-Each/dp/B07815QJNJ/ref=mp_s_a_1_14_0o_wf?dchild=1&keywords=cantaloupe+organic&qid=1619833485&sr=8-14"
+        }
+      ]
+    },
+    {
+      "name": "Microgreens",
+      "links": [
+        {
+          "label": "Microgreens",
+          "url": "https://www.amazon.com/Change-8215-Certified-Microgreens-Organic/dp/B07KWN7C2J/ref=mp_s_a_1_14?dchild=1&keywords=organic+microgreens&qid=1619836606&sr=8-14"
+        }
+      ]
+    },
+    {
+      "name": "Mulberries",
+      "links": [
+        {
+          "label": "Mulberries",
+          "url": "https://www.amazon.com/Navitas-Organics-Mulberries-oz-Bag/dp/B0014ZCCCO/ref=mp_s_a_1_4?dchild=1&keywords=mulberries+organic&qid=1619838072&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Mustard Greens",
+      "links": [
+        {
+          "label": "Mustard Greens",
+          "url": "https://www.amazon.com/Red-Garnet-Mustard-Green-Seeds/dp/B08RSMSKHR/ref=mp_s_a_1_11?dchild=1&keywords=mustard+greens&qid=1619833889&sr=8-11"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Osaka-Purple-Mustard-Green-Seeds/dp/B08RSK2CGT/ref=mp_s_a_1_8?dchild=1&keywords=mustard+greens&qid=1619833889&sr=8-8"
+        }
+      ]
+    },
+    {
+      "name": "Orange",
+      "links": [
+        {
+          "label": "Orange",
+          "url": "https://www.amazon.com/Organic-Navel-Orange-One-Large/dp/B000P6L3ZU/ref=mp_s_a_1_4_0o_fs?dchild=1&keywords=orange&qid=1619833149&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Parsley",
+      "links": [
+        {
+          "label": "Parsley",
+          "url": "https://www.amazon.com/Organic-Parsley-Leaf-Chef-Jar/dp/B07CZ55523/ref=mp_s_a_1_6?dchild=1&keywords=organic+parsley&qid=1619831204&sr=8-6"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Organic-Italian-Parsley-1-Bunch/dp/B000RGWK50/ref=mp_s_a_1_3_0o_fs?dchild=1&keywords=parsley&qid=1619831355&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Papaya",
+      "links": [
+        {
+          "label": "Papaya",
+          "url": "https://www.amazon.com/Native-Forest-Organic-Papaya-Chunks/dp/B000F4ISDW/ref=mp_s_a_1_9?dchild=1&keywords=papaya+organic&qid=1619832910&sr=8-9"
+        }
+      ]
+    },
+    {
+      "name": "Pecans",
+      "links": [
+        {
+          "label": "Pecans",
+          "url": "https://www.amazon.com/AURORA-PRODUCTS-Pecans-Halves-Og/dp/B002HQPAM8/ref=mp_s_a_1_6_0o_wf?dchild=1&keywords=organic+pecans&qid=1619836516&sr=8-6"
+        }
+      ]
+    },
+    {
+      "name": "Pineapple",
+      "links": [
+        {
+          "label": "Pineapple",
+          "url": "https://www.amazon.com/Pineapple-Whole-Trade-Gaurantee-Organic/dp/B07DWH2Y59/ref=mp_s_a_1_6_0o_wf?dchild=1&keywords=papaya+organic+whole+foods&qid=1619832865&sprefix=papaya+organic&sr=8-6"
+        }
+      ]
+    },
+    {
+      "name": "Plum",
+      "links": [
+        {
+          "label": "Plum",
+          "url": "https://www.amazon.com/ORGANIC-Pitted-Prunes-Preservatives-ALLERGEN-FRIENDLY/dp/B08FHC1FRD/ref=mp_s_a_1_12?dchild=1&keywords=organic+plum&qid=1619836063&sr=8-12"
+        }
+      ]
+    },
+    {
+      "name": "Sweet Potato",
+      "links": [
+        {
+          "label": "Sweet Potato",
+          "url": "https://www.amazon.com/Yam-Garnet-Organic-1-Each/dp/B0787VSLKL/ref=mp_s_a_1_4_0o_wf?dchild=1&keywords=organic+sweet+potatoes&qid=1619835883&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Swiss Chard",
+      "links": [
+        {
+          "label": "Swiss Chard",
+          "url": "https://www.amazon.com/Organic-Green-Swiss-Chard-Bunch/dp/B00E3JDW22/ref=mp_s_a_1_3_0o_fs?dchild=1&keywords=swiss+chard&qid=1619834094&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Smoothie Premade",
+      "links": [
+        {
+          "label": "Smoothie Premade",
+          "url": "https://www.amazon.com/Orgain-20g-Plant-Based-Protein-Shake/dp/B087XSL57C/ref=mp_s_a_1_3?crid=2W8BRDF105DO5&keywords=orgain+plant+protein&qid=1670030715&sprefix=orgain+plan,aps,456&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Thyme",
+      "links": [
+        {
+          "label": "Thyme",
+          "url": "https://www.amazon.com/Simply-Organic-Thyme-Leaf-Whole/dp/B0169T7CY2/ref=mp_s_a_1_11?dchild=1&keywords=thyme&qid=1619831749&sr=8-11"
+        }
+      ]
+    },
+    {
+      "name": "Turnip",
+      "links": [
+        {
+          "label": "Turnip",
+          "url": "https://www.amazon.com/produce-aisle-101909-Organic-Turnips/dp/B00E3KS866/ref=mp_s_a_1_6_0o_fs?dchild=1&keywords=organic+turnip+greens&qid=1619832978&sr=8-6"
+        }
+      ]
+    },
+    {
+      "name": "Walnuts",
+      "links": [
+        {
+          "label": "Walnuts",
+          "url": "https://www.amazon.com/NOW-Foods-Walnuts-Organic-12-Ounce/dp/B000N1ZB6Y/ref=mp_s_a_1_4?dchild=1&keywords=organic+walnuts&qid=1619836562&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Watermelon",
+      "links": [
+        {
+          "label": "Watermelon",
+          "url": "https://www.amazon.com/Melon-Watermelon-Whole-Guarantee-Organic/dp/B07D6T7ZL9/ref=mp_s_a_1_9_0o_wf?dchild=1&keywords=cantaloupe+organic&qid=1619833485&sr=8-9"
+        }
+      ]
+    },
+    {
+      "name": "Yams",
+      "links": [
+        {
+          "label": "Yams",
+          "url": "https://www.amazon.com/Organic-Yams-Yellow-Orange-Flesh/dp/B000P6L4B8/ref=mp_s_a_1_3?almBrandId=QW1hem9uIEZyZXNo&dchild=1&fpw=alm&keywords=asparagus+organic&qid=1619834430&s=amazonfresh&sprefix=asp&sr=1-3"
+        }
+      ]
+    }
+  ],
+  "digestion-repair": [
+    {
+      "name": "GI Clear supplement",
+      "links": [
+        {
+          "label": "GI Clear supplement",
+          "url": "https://store.nuvisionhealthcenter.com/products/gi-clear?yotpo_token=3a231a497dbb9894c8e73ad5fadb6fa461fe5775&utm_source=yotpo&utm_medium=email&utm_campaign=map&ref=yotpo_8"
+        }
+      ]
+    },
+    {
+      "name": "Complete Enzymes",
+      "links": [
+        {
+          "label": "Complete Enzymes",
+          "url": "https://store.nuvisionhealthcenter.com/products/complete-enzyme?_pos=1&_sid=c8b72b429&_ss=r"
+        }
+      ]
+    },
+    {
+      "name": "GI Repair",
+      "links": [
+        {
+          "label": "GI Repair",
+          "url": "https://store.nuvisionhealthcenter.com/products/gi-repair?_pos=1&_sid=edd0be70e&_ss=r"
+        }
+      ]
+    },
+    {
+      "name": "Probiotic Strength",
+      "links": [
+        {
+          "label": "Probiotic Strength",
+          "url": "https://store.nuvisionhealthcenter.com/products/probiotic-strength?ref=yotpo_93"
+        }
+      ]
+    }
+  ],
+  "smoothies": [
+    {
+      "name": "Tribest Personal blender",
+      "links": [
+        {
+          "label": "Tribest Personal blender",
+          "url": "http://www.tribestlife.com/productcart/pc/viewCategories.asp?idCate gory=3"
+        }
+      ]
+    }
+  ],
+  "personal": [
+    {
+      "name": "sambartwilliams@gmail.com",
+      "links": [
+        {
+          "label": "sambartwilliams@gmail.com",
+          "url": "mailto:sambartwilliams@gmail.com"
+        }
+      ]
+    },
+    {
+      "name": "Find A Functional Medicine Coach Near You",
+      "links": [
+        {
+          "label": "Find A Functional Medicine Coach Near You",
+          "url": "https://www.ifm.org/find-a-practitioner/"
+        }
+      ]
+    }
+  ],
+  "sleep": [
+    {
+      "name": "Sleep Neck Pillows",
+      "links": [
+        {
+          "label": "Sleep Neck Pillows",
+          "url": "https://www.amazon.com/gp/product/B085Y33WZ7/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1"
+        }
+      ]
+    },
+    {
+      "name": "My Pillow For Side Sleeping",
+      "links": [
+        {
+          "label": "My",
+          "url": "https://www.amazon.com/MY-PILLOW-KING-FIRM-FILL/dp/B06WRRCXQB/ref=mp_s_a_1_6?dchild=1&keywords=my+pillow+firm&qid=1607563831&sr=8-6"
+        }
+      ]
+    },
+    {
+      "name": "Lower Waist Pillow",
+      "links": [
+        {
+          "label": "Lower Waist Pillow",
+          "url": "https://www.amazon.com/gp/product/B07DBY73XD/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1"
+        },
+        {
+          "label": "also",
+          "url": "https://www.amazon.com/MY-PILLOW-KING-FIRM-FILL/dp/B06WRRCXQB/ref=mp_s_a_1_6?dchild=1&keywords=my+pillow+firm&qid=1607563831&sr=8-6"
+        }
+      ]
+    },
+    {
+      "name": "Lower Waist Pillow 2",
+      "links": [
+        {
+          "label": "Lower Waist Pillow 2",
+          "url": "https://www.amazon.com/gp/product/B0759B2NPP/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1"
+        }
+      ]
+    },
+    {
+      "name": "Breathe Right Strips",
+      "links": [
+        {
+          "label": "Breathe Right Strips",
+          "url": "https://www.amazon.com/Breathe-Right-Nasal-Strips-Sensitive/dp/B07J136Y7S/ref=sr_1_2?dchild=1&keywords=breathe+right+strips&qid=1603647156&sr=8-2"
+        }
+      ]
+    },
+    {
+      "name": "Nasal Dilator",
+      "links": [
+        {
+          "label": "Nasal Dilator",
+          "url": "https://www.amazon.com/AIRMAX-Nasal-Dilator-Better-Sleep/dp/B0753J811P/ref=mp_s_a_1_18?dchild=1&keywords=breathing+aid+during+sleep&qid=1622908169&sr=8-18"
+        }
+      ]
+    },
+    {
+      "name": "Nose Vents",
+      "links": [
+        {
+          "label": "Nose Vents",
+          "url": "https://www.amazon.com/Original-Nose-Vents-Breathing-Snoring/dp/B01DKR1AUI/ref=mp_s_a_1_21?dchild=1&keywords=breathing+during+sleep+aid&qid=1622908269&sr=8-21"
+        }
+      ]
+    }
+  ],
+  "breakfast": [
+    {
+      "name": "Pancakes",
+      "links": [
+        {
+          "label": "Pancakes",
+          "url": "https://www.amazon.com/Pamelas-Products-Gluten-Baking-Pancake/dp/B0046HJYM8/ref=sr_1_10?crid=1OZVHN4SN9R2C&keywords=pamela+baking+and+pancake+mix+gluten+free&qid=1553149739&s=gateway&sprefix=baking+&+pancake+mix+gluten,aps,188&sr=8-10&th=1"
+        }
+      ]
+    }
+  ],
+  "lunch": [
+    {
+      "name": "Quinoa Rice",
+      "links": [
+        {
+          "label": "Quinoa Rice",
+          "url": "https://www.amazon.com/Seeds-Change-Organic-Quinoa-Brown/dp/B004XUDWW6/ref=sr_1_54?crid=2BI0OA2B430S&keywords=brown+rice+basmati+organic&qid=1553157082&s=gateway&sprefix=brown+rice+basm,aps,193&sr=8-54"
+        }
+      ]
+    }
+  ],
+  "dinner": [
+    {
+      "name": "Whole 30 cookbook",
+      "links": [
+        {
+          "label": "Whole 30 cookbook",
+          "url": "https://www.amazon.com/Defined-Dish-Wholesome-Weeknights-Endorsed/dp/0358004411/ref=mp_s_a_1_6?dchild=1&keywords=whole+30+cookbook&qid=1603646443&sprefix=whole+30+cook&sr=8-6"
+        }
+      ]
+    }
+  ],
+  "post-workout": [
+    {
+      "name": "Isopure",
+      "links": [
+        {
+          "label": "Isopure",
+          "url": "https://www.amazon.com/Isopure-Protein-Isolate-Raspberry-Bottles/dp/B0BNR2V3KX/ref=pd_aw_sim_hxwPM1_sspa_mw_detail_m_sccl_1/143-0806382-4449244?pd_rd_w=o9TFE&content-id=amzn1.sym.58fdff9c-0e96-4d3d-a50d-0a417b4dd8de&pf_rd_p=58fdff9c-0e96-4d3d-a50d-0a417b4dd8de&pf_rd_r=SCBP95F0M6AXMFBW6B60&pd_rd_wg=xgkcS&pd_rd_r=bbfec92d-6f22-4a55-94cf-612ed7f8dc41&pd_rd_i=B0BNSTRH9P&psc=1&th=1"
+        }
+      ]
+    }
+  ],
+  "future-supplements": [
+    {
+      "name": "MRM Electrolytes",
+      "links": [
+        {
+          "label": "MRM Electrolytes",
+          "url": "https://www.amazon.com/MRM-Nutrition-Electrolyte-Electrolytes-Gluten-Free/dp/B0BW15F29Y/ref=mp_s_a_1_1?crid=3R8SFI28M461U&dib=eyJ2IjoiMSJ9.DcGhOEN5XhqJHPzeJISfS4tUVWilpCPCHbVpmY_fW67uoS6ptiLbB14DcUYc5HQMel3t0FGzNbwLi3oA55ld-OCBFS5VVqNlvhSLxkL28ifT9ZjFKABZ0l1XgYVp-MFGc0I1uMj81rNfc_avTfEkwk-x1HkJIQtNbeOL2sAfQNg-BiArsjcJbBZbEnwiJTjK_2A5HQJxzUTG6wKkDapmiA.i3iZQFcFUCm9B2ss5gx3BZYFLz6CdNK8kKxh4TbeUZY&dib_tag=se&keywords=MRM+nutrition+hydration&qid=1749668047&sprefix=mrm+nutrition+hydration,aps,158&sr=8-1"
+        }
+      ]
+    },
+    {
+      "name": "MRM RELOAD BCAA+G",
+      "links": [
+        {
+          "label": "MRM RELOAD BCAA+G",
+          "url": "https://www.amazon.com/MRM-Reload-Post-Workout-Recovery-Island/dp/B00LBKCGQY/ref=mp_s_a_1_1?crid=3KHKRLWEIZMW&dib=eyJ2IjoiMSJ9.nKDmLmRvA6P7gqlCK3bkSkFP9AJixCsWpg_ilS1mkd-dNNs0uPa3AtNo0auiFhvhVuGzbOTiV8kiN_dOROHDH9cY64i4XBENXfPwGIe7HJz4_PjEWEN7xVs4AgvS5Lm0NRsfCzybBldyCZW08ZVoQ172Y0vXIBBjEhvGp5zwmVSRy83e1Zp9cNOsHc97YRa6JZ4lfxBY-27poIUztWjwoQ.GWmp7-_BwI3LX95qZQ-yFv1Bv6ODK6aU-8B95ac01mU&dib_tag=se&keywords=MRM+Reload&qid=1749668235&sprefix=mrm+reloa,aps,159&sr=8-1"
+        }
+      ]
+    },
+    {
+      "name": "Zoa",
+      "links": [
+        {
+          "label": "Zoa",
+          "url": "https://a.co/d/8Ls2POw"
+        }
+      ]
+    },
+    {
+      "name": "Salud",
+      "links": [
+        {
+          "label": "Salud",
+          "url": "https://www.amazon.com/Salud-Energy-Focus-Powder-Pineapple/dp/B0BKVH49D3/ref=sr_1_6?crid=3J95EZ6SKSXUQ&dib=eyJ2IjoiMSJ9.4hhdHeuiPGrnnunZ0MLc3N1wZBJzki2cGylSkYLGT7SnLnZpcOBTYvXEHms7FryacRO3fdFCFTvmuF9RleElpDieQebpyiQ1cE2ThZn2HGeJebytUtEDJHPI5myrgr3czdRKf1blQiUqMViWP_nRUErmfdzmzXbWdaZCEMFPjPgtMQUuy4n-qH2eDBMPOEGKNW3rSnCvqQdcW5Ap-oi9gbVWosS9xNFPP-etV6z4iD-_DYca398futDA2Aqcz3lgJraDmB_34LauTUYUjif7y2Cwr_C6k3DZlG09HMqMWts.4zMy7TDDZ9dkSS6tRffbXs9WcdO2ejeBvCgO4OJsW_A&dib_tag=se&keywords=salud&qid=1724518176&sprefix=salud,aps,285&sr=8-6&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Full Focus",
+      "links": [
+        {
+          "label": "Full Focus",
+          "url": "https://www.amazon.com/gp/aw/d/B0CTKZWS2C?ref=ppx_pt2_mob_b_prod_image"
+        }
+      ]
+    },
+    {
+      "name": "Working Athlete",
+      "links": [
+        {
+          "label": "Working Athlete",
+          "url": "https://www.amazon.com/Wilderness-Athlete-Booster-Caffeine-Low-Carb/dp/B09X6583SB?ref_=ast_sto_dp&th=1"
+        },
+        {
+          "label": "1",
+          "url": "https://www.amazon.com/Wilderness-Athlete-Hydrate-Hydration-Electrolyte/dp/B09X7HKSZG/ref=sr_1_1?crid=P2VJ0RZ04XJU&dib=eyJ2IjoiMSJ9.aCZcSs6AEFJnH_oPdMiEFmjCQCC6rXrEvQbgq3McFWTZ34VUVUSNcgoHwA0JcA_ogF5NjiNIpdRQs0zlQXjZpO0vVj7GujlpYQYKFjMEqjhf6QIPILuEhFn232j6wZywIvsMKeJFVP0BowQZLgh_RsJW-g-UP2al9-gH9GNbhCWarq99sTh8GwOU9-Uv-sX1mUmUKJMFMsDnjU43w-riKlCl8WZ50g2rDgC9JPzSBws.VDHY1-8V-M-lVHWF09Avtm3sM2HFvjWp7_A-N5KdkCY&dib_tag=se&keywords=working+athlete&qid=1715902196&sprefix=working+ath,aps,181&sr=8-1"
+        }
+      ]
+    },
+    {
+      "name": "Daily Greens",
+      "links": [
+        {
+          "label": "Daily Greens",
+          "url": "https://www.amazon.com/Laird-Superfood-Prebiotic-Greens-Powder/dp/B0C2RC7F1N/ref=sr_1_8?crid=1O2D1MOX4G7CI&dib=eyJ2IjoiMSJ9.ZuzUFL-O-efeZu6BNXvEbDFgm-44uUd836xi-kOcI9vTIaMYJ0x74s76MCqPZIoQuj4RAE4qYnrCY1cuIAJkVhrgrNG7M9i9405veZ4FPLTtCy2brp9S2f9YAEO-jlTFmXyUrqA9Y0eBsyWG12OwJ0_GxS-aJg2lPTQGJP3BI6Qqq_kqTdCYDLr01LD45qDMwAqfl76LxHljivHp_0nJiPb69dRasKmGx5DIwCB3Ir9bsiqfkdT1eyJptqpnuZqi.PMJzKTTxJIMjKvxtsZqQAjzPCgpiDNW7skTubxitat0&dib_tag=se&keywords=laird+prebiotic&qid=1768844856&sprefix=laird+prebi,aps,541&sr=8-8&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin C",
+      "links": [
+        {
+          "label": "Vitamin C",
+          "url": "https://a.co/d/7ptGuTX"
+        }
+      ]
+    },
+    {
+      "name": "Iron & Herbs",
+      "links": [
+        {
+          "label": "Iron & Herbs",
+          "url": "https://www.amazon.com/Floradix-Vegetarian-Liquid-Supplement-Support/dp/B08TCBFSNR/ref=sr_1_2?crid=3H88WVDF35H16&keywords=floradix&qid=1703289322&sprefix=floradix,aps,382&sr=8-2"
+        }
+      ]
+    },
+    {
+      "name": "L Theanine",
+      "links": [
+        {
+          "label": "L Theanine",
+          "url": "https://www.amazon.com/BulkSupplements-L-Theanine-Powder-100-Grams/dp/B00E7GESLA/ref=mp_s_a_1_1_sspa?crid=10THJAOMF9RX2&dib=eyJ2IjoiMSJ9.rzJRfS_JVbMpYjgX5CvzMZZsmYQyxPayZ4RDkOOjARPZ2TaoizK0MRcACYhhWIclAk-rW7lxv8rlyJCFIa1DjRDbosoqNONIf-Yw5OkW-HX6349A8etwKznCpDBUgjoZFW1kDHDJiY4ULIYt0dPKOY08RZnN1Azvy2X2kRZGoGle9KeFKy7HBoq8GeZelFwqHs8TJusuObRgeDgrTmdLqQ.fal5xWOpGtgAy8NO63UfkP0jIw9FMXXaj-r0mwM9i6A&dib_tag=se&keywords=l+theanine+powder&qid=1752037497&rdc=1&sprefix=l+theanine+powder,aps,159&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9waG9uZV9zZWFyY2hfYXRm&psc=1"
+        }
+      ]
+    },
+    {
+      "name": "Matcha Powder",
+      "links": [
+        {
+          "label": "Matcha Powder",
+          "url": "https://www.amazon.com/Organic-Kidney-Cleanse-Tea-Superfoods/dp/B01M03ARZT/ref=mp_s_a_1_2_sspa?crid=1ME6OATRIG3W8&dib=eyJ2IjoiMSJ9.EA2yUpDf52Zgpw5F0_y7CvuEpks1OgKdI81NzPc9CtKTfjqrW40U5mQQJsCoG9c52oefI1qDiexzfXjsR7xoKFCtb8jFSmtlfvQ97H-Bq42YOwoVlNTbA5wBCP8i1ggWWalj60o674XJnf-jZx6U6yVqHbUq6VUzEJI7fMYyOwGEDpN6nYiugNsFM4MwWlC24HdDY7PIektaV-bE3bxtqA.M_bA8GISvlbYBfso9AIp4NHQbxgeukzbf0X5_yeOd0I&dib_tag=se&keywords=kidney+cleanse+powder&qid=1742484611&sprefix=kidney+cleanse+powder,aps,154&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9waG9uZV9zZWFyY2hfYXRm&psc=1"
+        }
+      ]
+    },
+    {
+      "name": "M Drive",
+      "links": [
+        {
+          "label": "M Drive",
+          "url": "https://www.amazon.com/Mdrive-Nootropic-Cognitive-Preservation-Alertness/dp/B099ZD3ZW2/ref=sr_1_1?crid=3VUI8E2NVNSEC&keywords=M+Drive+brain&qid=1696701959&sprefix=m+drive+brain,aps,192&sr=8-1"
+        }
+      ]
+    },
+    {
+      "name": "Collagen Peptides",
+      "links": [
+        {
+          "label": "Collagen Peptides",
+          "url": "https://a.co/d/0W0r7HP"
+        }
+      ]
+    },
+    {
+      "name": "DMAE",
+      "links": [
+        {
+          "label": "DMAE",
+          "url": "https://www.amazon.com/BulkSupplements-DMAE-Bitartrate-Powder-500-grams/dp/B00EYD7MHI/ref=mp_s_a_1_1_sspa?crid=3NW7MYJSQNGIZ&keywords=dmae&qid=1687443232&sprefix=dmae,aps,173&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9waG9uZV9zZWFyY2hfYXRm&psc=1"
+        }
+      ]
+    },
+    {
+      "name": "Calm CP",
+      "links": [
+        {
+          "label": "Calm CP",
+          "url": "https://www.amazon.com/NeuroScience-Calm-Phosphatidylserine-Banaba-Capsules/dp/B00H85ZPLE/ref=mp_s_a_1_2_sspa?crid=2O5EL22OZ4HW&keywords=phosphatidylserine+neuroscience+blend&qid=1683319952&sprefix=phosphatidylserine+neur,aps,665&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFNWDdXQlBaRkE0S0gmZW5jcnlwdGVkSWQ9QTA1NTI2ODYzMENGTktJUERXMUQzJmVuY3J5cHRlZEFkSWQ9QTEwMjA1NTkyNkowVlJQTUNJTE9UJndpZGdldE5hbWU9c3BfcGhvbmVfc2VhcmNoX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU="
+        }
+      ]
+    },
+    {
+      "name": "Colostrum",
+      "links": [
+        {
+          "label": "Colostrum",
+          "url": "https://www.amazon.com/Ancestral-Supplements-Grass-Fed-Colostrum/dp/B07NKBD9LF/ref=mp_s_a_1_3?dchild=1&keywords=colostrum&qid=1623287682&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Glucosamine Chondroitin",
+      "links": [
+        {
+          "label": "Glucosamine Chondroitin",
+          "url": "https://www.amazon.com/Glucosamine-Chondroitin-Turmeric-Boswellia-2100mg/dp/B0734J8V77/ref=mp_s_a_1_5?dchild=1&keywords=repair+meniscus+supplement+glucosamine+and+chondroitin&qid=1632498651&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Magnesium Pill",
+      "links": [
+        {
+          "label": "Magnesium Pill",
+          "url": "https://www.amazon.com/MagEnhance-Supplement-Magnesium-L-Threonate-Fibromyalgia-Magnesium/dp/B073WZ9SM3/ref=sr_1_3?crid=2Q1DNWIFUX3OJ&keywords=magenhance+best+magnesium+supplement&qid=1561762753&s=hpc&sprefix=Magenhan,aps,192&sr=1-3"
+        }
+      ]
+    },
+    {
+      "name": "Testboost",
+      "links": [
+        {
+          "label": "Testboost",
+          "url": "https://www.amazon.com/Medix-SCULPTnation-TestBoost-90-Capsules/dp/B089NNNDF2/ref=sr_1_1?crid=2L3AUOBIWDEF7&dchild=1&keywords=test+boost&qid=1603647626&sprefix=test+boo,aps,235&sr=8-1"
+        }
+      ]
+    },
+    {
+      "name": "Krill Oil",
+      "links": [
+        {
+          "label": "Krill Oil",
+          "url": "https://shop.mercola.com/product/665/1/krill-oil-capsules-180-per-bottle-90-day-supply"
+        }
+      ]
+    },
+    {
+      "name": "Vision Essentials Gold",
+      "links": [
+        {
+          "label": "Vision Essentials Gold",
+          "url": "https://www.amazon.com/Dr-Whitakers-Vision-Essentials-Gold/dp/B01BPALRUU/ref=sr_1_2_sspa?crid=2V8OBPR24HSLY&dchild=1&keywords=dr+whitaker+eye+vitamins&qid=1605065226&sprefix=dr.+whitaker+eye,aps,1289&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyQUxFMFlJU1JHUkpXJmVuY3J5cHRlZElkPUEwNzYzNDAzMk1VR0FPVVNDMkI2RSZlbmNyeXB0ZWRBZElkPUEwNzI2ODA5MjdYRzJNTllEMVNMTSZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU="
+        }
+      ]
+    },
+    {
+      "name": "Eagle Eye",
+      "links": [
+        {
+          "label": "Eagle Eye",
+          "url": "https://www.amazon.com/Health-and-Gaming-Eagle-Eye/dp/B07ZHJXHFK/ref=mp_s_a_1_18?dchild=1&keywords=eye+supplement+for+dry+eyes&qid=1628259621&sr=8-18"
+        }
+      ]
+    },
+    {
+      "name": "BioAstin Hawaiian Astaxanthin",
+      "links": [
+        {
+          "label": "BioAstin Hawaiian Astaxanthin",
+          "url": "https://www.amazon.com/BioAstin-Hawaiian-Astaxanthin-Supports-Naturally/dp/B0039ITKU6/ref=sr_1_6?crid=1MF0EMXUYPLS&keywords=astaxanthin+4mg&qid=1639294362&s=hpc&sprefix=Asta,hpc,223&sr=1-6&th=1"
+        }
+      ]
+    },
+    {
+      "name": "NMH",
+      "links": [
+        {
+          "label": "NMH",
+          "url": "https://www.amazon.com/Clean-NMN-Powder-Nicotinamide-Mononucleotide/dp/B07ZS1Z853/ref=sr_1_5?crid=3Q8F8BPWUP205&keywords=nmn+powder+anti+aging&qid=1677351217&sprefix=nmn+powder+ant+aging,aps,152&sr=8-5"
+        },
+        {
+          "label": "1",
+          "url": "https://donotage.org/product/pure-nmn/"
+        }
+      ]
+    }
+  ],
+  "powders": [
+    {
+      "name": "Thyroid Support",
+      "links": [
+        {
+          "label": "Thyroid Support",
+          "url": "https://www.amazon.com/Wixar-Wildcrafted-Sea-Moss-Powder/dp/B08KTQBRRX/ref=mp_s_a_1_1?crid=M4RXZGEYUIBH&keywords=thyroid+support+powder&qid=1654574748&sprefix=thyroid+support+powder,aps,144&sr=8-1"
+        }
+      ]
+    },
+    {
+      "name": "Nano-Silver",
+      "links": [
+        {
+          "label": "Nano-Silver",
+          "url": "https://www.amazon.com/Optivida-Nano-Silver-Solution-10PPM/dp/B07N1WZ6GR/ref=sr_1_1_sspa?dchild=1&keywords=nano+silver+solution&qid=1624655789&s=hpc&sr=1-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFMVVRWSVYyVk9VUjYmZW5jcnlwdGVkSWQ9QTA5NDIxNDQyVldLSENGUTM4VldTJmVuY3J5cHRlZEFkSWQ9QTA0NTY0NDYxTU1INTBDOFg5MUlBJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ=="
+        }
+      ]
+    },
+    {
+      "name": "GI Repair",
+      "links": [
+        {
+          "label": "GI Repair",
+          "url": "https://store.nuvisionhealthcenter.com/products/gi-repair?_pos=1&_sid=c590d701a&_ss=r"
+        }
+      ]
+    },
+    {
+      "name": "Gut Lining Powder",
+      "links": [
+        {
+          "label": "Gut Lining Powder",
+          "url": "https://www.amazon.com/gp/product/B07MC93DHH/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1"
+        }
+      ]
+    },
+    {
+      "name": "Green Powder",
+      "links": [
+        {
+          "label": "Green Powder",
+          "url": "https://www.amazon.com/BodyHealth-PerfectAmino-Essential-Supplement-Utilization/dp/B07M7L4DPV/ref=sr_1_fkmrnull_3?keywords=BodyHealth+PerfectAmino&qid=1554161823&s=hpc&sr=1-3-fkmrnull&th=1"
+        }
+      ]
+    },
+    {
+      "name": "GI Clear supplement",
+      "links": [
+        {
+          "label": "GI Clear supplement",
+          "url": "https://store.nuvisionhealthcenter.com/products/gi-clear?yotpo_token=3a231a497dbb9894c8e73ad5fadb6fa461fe5775&utm_source=yotpo&utm_medium=email&utm_campaign=map&ref=yotpo_8"
+        }
+      ]
+    },
+    {
+      "name": "Magnesium Powder",
+      "links": [
+        {
+          "label": "Magnesium Powder",
+          "url": "https://www.amazon.com/Doctors-Best-Absorption-Magnesium-Headaches/dp/B016KO48Y8/ref=mp_s_a_1_4?crid=O7C7ILUAV9U8&keywords=magnesium+powder&qid=1655477347&rdc=1&sprefix=magensium+po,aps,209&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Amino Powder",
+      "links": [
+        {
+          "label": "Amino Powder",
+          "url": "https://www.amazon.com/BodyHealth-PerfectAmino-Essential-Supplement-Utilization/dp/B07M7L4DPV/ref=mp_s_a_1_3?crid=3VJOHUB01W4ZI&keywords=perfect+amino&qid=1655479722&sprefix=perfect+amino,aps,138&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "B Complex",
+      "links": [
+        {
+          "label": "B Complex",
+          "url": "https://www.amazon.com/Organic-Vitamin-Complex-Liquid-Absorption/dp/B08221NY2L/ref=mp_s_a_1_10?crid=3VISKTF6LUG9T&keywords=all+vitamin+b\u2019s+in+one+powder&qid=1660859979&sprefix=all+vitamin+b+s+in+one+powder,aps,154&sr=8-10"
+        }
+      ]
+    }
+  ],
+  "supplement-guide": [
+    {
+      "name": "Brain Booster",
+      "links": [
+        {
+          "label": "Brain Booster",
+          "url": "https://www.amazon.com/Brain-Supplement-Nootropics-Booster-Concentration/dp/B07RP44QPT/ref=sr_1_1_sspa?dchild=1&keywords=increase+iq+supplement&qid=1629481313&sr=8-1-spons&psc=1&smid=A26QVYA1A3ULD9&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFNTkM2VkhTQU1JNVomZW5jcnlwdGVkSWQ9QTEwMjk4MTYxRVI3NFgxVEtEVk1NJmVuY3J5cHRlZEFkSWQ9QTEwMTc4MDgxN1NYS05PRkI5NEZKJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ=="
+        }
+      ]
+    },
+    {
+      "name": "Greens Organic Supplements Glaucoma",
+      "links": [
+        {
+          "label": "Greens Organic Supplements Glaucoma",
+          "url": "https://www.amazon.com/Green-Organic-Supplements-Glaucoma/dp/B07W42NHMD/ref=mp_s_a_1_3?crid=32W6QIEQ70MG4&keywords=glaucoma+supplement&qid=1636996365&sprefix=glycoma+supplemen,aps,164&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Naturelo",
+      "links": [
+        {
+          "label": "Naturelo",
+          "url": "https://www.amazon.com/NATURELO-Eye-Health-Vitamins-Preservation/dp/B07LDFC8HG/ref=mp_s_a_1_14?crid=2ME8WQNZS0F6B&hasWorkingJavascript=1&keywords=cataracts+supplement&qid=1636996411&sprefix=cataracts+supplemen,aps,174&sr=8-14"
+        }
+      ]
+    },
+    {
+      "name": "Gummy Digital Bluelight support",
+      "links": [
+        {
+          "label": "Gummy Digital Bluelight support",
+          "url": "https://www.amazon.com/Life-Extension-Digital-Support-Science/dp/B07YN6PZ94/ref=mp_s_a_1_16?crid=MEH5FP0P0FMF&keywords=eye+support&qid=1636996052&sprefix=eye+suppor,aps,156&sr=8-16"
+        }
+      ]
+    },
+    {
+      "name": "Hydro Eyes",
+      "links": [
+        {
+          "label": "Hydro Eyes",
+          "url": "https://www.amazon.com/HydroEye-Softgels-Dry-Relief-Count/dp/B003UNOY7Y/ref=sr_1_5?dchild=1&keywords=hydro+eye&qid=1628277969&sr=8-5#customerReviews"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin C",
+      "links": [
+        {
+          "label": "Vitamin C",
+          "url": "https://www.amazon.com/Natures-Bounty-Vitamin-Supplement-Supports/dp/B000GG87V2/ref=mp_s_a_1_3?dchild=1&keywords=vitamin+c&qid=1628259056&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Selenium",
+      "links": [
+        {
+          "label": "Selenium",
+          "url": "https://www.amazon.com/Selenium-Tablets-Vegetarian-Supplement-Carlyle/dp/B08L9ZZTJR/ref=mp_s_a_1_9?dchild=1&keywords=selenium&qid=1628259005&sr=8-9"
+        }
+      ]
+    },
+    {
+      "name": "Zinc",
+      "links": [
+        {
+          "label": "Zinc",
+          "url": "https://www.amazon.com/Natures-Bounty-Zinc-Caplets-100/dp/B000GCQ8X0/ref=mp_s_a_1_3?dchild=1&keywords=zinc&qid=1628259088&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin D3 and with 300-500mcg of Vitamin K2 MK7",
+      "links": [
+        {
+          "label": "Vitamin D3 and with 300-500mcg of Vitamin K2 MK7",
+          "url": "https://www.amazon.com/Vitamin-Softgels-Strength-Formula-Promotes/dp/B07XWDCBFB/ref=mp_s_a_1_10?dchild=1&keywords=IU+of+vitamin+D3+++K2&qid=1628259168&sr=8-1"
+        }
+      ]
+    },
+    {
+      "name": "Garlic",
+      "links": [
+        {
+          "label": "Garlic",
+          "url": "https://www.amazon.com/BRI-Nutrition-Odorless-Garlic-Supplement/dp/B06XH5VVXG/ref=sr_1_6?dchild=1&keywords=garlic+supplement&qid=1628275277&s=hpc&sr=1-6"
+        }
+      ]
+    },
+    {
+      "name": "Monolaurin",
+      "links": [
+        {
+          "label": "Monolaurin",
+          "url": "https://www.amazon.com/gp/product/B017RHHEVG/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1"
+        }
+      ]
+    },
+    {
+      "name": "Iron",
+      "links": [
+        {
+          "label": "Iron",
+          "url": "https://www.amazon.com/dp/B003PGJLRO?psc=1&smid=ATVPDKIKX0DER&ref_=chk_typ_imgToDp"
+        }
+      ]
+    },
+    {
+      "name": "100B Ancient Probiotics",
+      "links": [
+        {
+          "label": "100B Ancient Probiotics",
+          "url": "https://www.amazon.com/gp/aw/d/B07MG5S1NK?ref=ppx_pt2_mob_b_prod_image"
+        }
+      ]
+    },
+    {
+      "name": "Viteyes",
+      "links": [
+        {
+          "label": "Viteyes",
+          "url": "https://www.amazon.com/VITEYES\u00ae-Tear-Support-Count-Packaging/dp/B07F13RS6V/ref=sr_1_42?dchild=1&keywords=eye+supplement+powder&qid=1620834312&sr=8-42&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Dr. Whitaker's Ocular",
+      "links": [
+        {
+          "label": "Dr. Whitaker's Ocular",
+          "url": "https://www.amazon.com/Dr-Whitakers-Supplement-Intraocular-Circulation/dp/B009SD8YVM/ref=sr_1_5?dchild=1&keywords=eye+watery+support+powder&qid=1620834492&sr=8-5#customerReviews"
+        }
+      ]
+    },
+    {
+      "name": "Dr Mercola Eye Support",
+      "links": [
+        {
+          "label": "Dr Mercola Eye Support",
+          "url": "https://www.amazon.com/Dr-Mercola-Eye-Support-Astaxanthin/dp/B004YK1J8E/ref=sr_1_3?dchild=1&keywords=dr+mercola+eye+support&qid=1612280694&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Bio Complete 3",
+      "links": [
+        {
+          "label": "Bio Complete 3",
+          "url": "https://www.amazon.com/Bio-Complete-Prebiotic-Probiotic-Postbiotic/dp/B07XXBZWKV/ref=sr_1_10?dchild=1&keywords=gundry+complete+3+bio+md&qid=1611847234&sr=8-10"
+        }
+      ]
+    },
+    {
+      "name": "Thorne Berberine",
+      "links": [
+        {
+          "label": "Thorne Berberine",
+          "url": "https://www.amazon.com/Thorne-Research-Berberine-500-60-Vegetarian-Capsules/dp/B009LI7VRC/ref=sr_1_2?dchild=1&keywords=Berbiene&qid=1620834873&sr=8-2"
+        }
+      ]
+    },
+    {
+      "name": "Ortho Spore IG",
+      "links": [
+        {
+          "label": "Ortho Spore IG",
+          "url": "https://www.purelyintegrative.com/products/ortho-spore-ig"
+        }
+      ]
+    },
+    {
+      "name": "SBI Protect",
+      "links": [
+        {
+          "label": "SBI Protect",
+          "url": "https://www.amazon.com/SBI-Protect-Ortho-Molecular-Capsules/dp/B07DHWQ7TX/ref=sr_1_3?dchild=1&keywords=SBI+Protect&qid=1608917551&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "Turvia",
+      "links": [
+        {
+          "label": "Turvia",
+          "url": "https://store.iprogressivemed.com/product/turiva-60-caps-by-orthomolecular/"
+        }
+      ]
+    },
+    {
+      "name": "Turmeric Curcumin with BioPerine",
+      "links": [
+        {
+          "label": "Turmeric Curcumin with BioPerine",
+          "url": "https://www.amazon.com/gp/product/B01DBTFO98/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1"
+        }
+      ]
+    },
+    {
+      "name": "Lutenol",
+      "links": [
+        {
+          "label": "Lutenol",
+          "url": "https://www.amazon.com/gp/product/B07KPR6SR5/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1"
+        }
+      ]
+    },
+    {
+      "name": "Vision Essentials Gold",
+      "links": [
+        {
+          "label": "Vision Essentials Gold",
+          "url": "https://www.amazon.com/Dr-Whitakers-Vision-Essentials-Gold/dp/B01BPALRUU/ref=sr_1_2_sspa?crid=2V8OBPR24HSLY&dchild=1&keywords=dr+whitaker+eye+vitamins&qid=1605065226&sprefix=dr.+whitaker+eye,aps,1289&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyQUxFMFlJU1JHUkpXJmVuY3J5cHRlZElkPUEwNzYzNDAzMk1VR0FPVVNDMkI2RSZlbmNyeXB0ZWRBZElkPUEwNzI2ODA5MjdYRzJNTllEMVNMTSZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU="
+        }
+      ]
+    },
+    {
+      "name": "Ultimate Eye Support",
+      "links": [
+        {
+          "label": "Ultimate Eye Support",
+          "url": "https://www.amazon.com/Andrew-Lessman-Ultimate-Support-Capsules/dp/B07PWHCWQG/ref=sr_1_21_sspa?crid=2V8OBPR24HSLY&dchild=1&keywords=dr+whitaker+eye+vitamins&qid=1605065382&sprefix=dr.+whitaker+eye,aps,1289&sr=8-21-spons&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExVjBSSFc0WEtVT0c0JmVuY3J5cHRlZElkPUEwMjUxMDkzMjVVUzhDTklTRlUzUiZlbmNyeXB0ZWRBZElkPUEwMTgyODE5MjkzVjlJSzhTQzRTTiZ3aWRnZXROYW1lPXNwX210ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Pure Encapsulations",
+      "links": [
+        {
+          "label": "Pure Encapsulations",
+          "url": "https://www.amazon.com/dp/B00062IF54/?coliid=I2OLJU12QR0BTW&colid=1U75LHW5TCO2F&ref_=lv_ov_lig_dp_it&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Krill Oil",
+      "links": [
+        {
+          "label": "Krill Oil",
+          "url": "https://shop.mercola.com/product/665/1/krill-oil-capsules-180-per-bottle-90-day-supply"
+        }
+      ]
+    },
+    {
+      "name": "Magnesium Spray",
+      "links": [
+        {
+          "label": "Magnesium Spray",
+          "url": "https://www.amazon.com/Ancient-Minerals-Magnesium-Zechstein-Chloride/dp/B001AD0HL8/ref=sr_1_5?crid=333M5N4QXL2S7&keywords=magnesium+oil+ancient+mineral&qid=1551939680&s=gateway&sprefix=magnesium+oil+anci,aps,265&sr=8-5&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Thorne Multivitamin 2.0",
+      "links": [
+        {
+          "label": "Thorne Multivitamin 2.0",
+          "url": "https://www.amazon.com/dp/B00FOTMGTU/?coliid=I342BSRID2BSZW&colid=3KBY8ZASW9SM2&psc=1&ref_=lv_ov_lig_dp_it"
+        }
+      ]
+    },
+    {
+      "name": "Amino Powder",
+      "links": [
+        {
+          "label": "Amino Powder",
+          "url": "https://www.amazon.com/BodyHealth-PerfectAmino-Essential-Supplement-Utilization/dp/B07M7L4DPV/ref=sr_1_fkmrnull_3?keywords=BodyHealth+PerfectAmino&qid=1554161823&s=hpc&sr=1-3-fkmrnull&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Digestive Enzyme",
+      "links": [
+        {
+          "label": "Digestive Enzyme",
+          "url": "https://www.amazon.com/dp/B07CLJZ92F/?coliid=I3RCC7G79INOCP&colid=24A4Q78M5BDSK&ref_=lv_ov_lig_dp_it&th=1"
+        }
+      ]
+    },
+    {
+      "name": "New Probiotic",
+      "links": [
+        {
+          "label": "New Probiotic",
+          "url": "https://www.amazon.com/dp/B01IMGUEFE/?coliid=I28GJRUH52YTYK&colid=2GMFS3EPWTFBS&ref_=lv_ov_lig_dp_it&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Chewy Probiotic",
+      "links": [
+        {
+          "label": "Chewy Probiotic",
+          "url": "https://www.amazon.com/dp/B071NJGPB1/?coliid=I2BX3NE1CT5K2N&colid=2GMFS3EPWTFBS&ref_=lv_ov_lig_dp_it&th=1"
+        }
+      ]
+    },
+    {
+      "name": "HPA Adapt",
+      "links": [
+        {
+          "label": "HPA Adapt",
+          "url": "https://www.amazon.com/dp/B00JCL3FR8/?coliid=I2KDBE5JDR898U&colid=C690PSV6VFOP&psc=0&ref_=lv_ov_lig_dp_it"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin D3 + K2",
+      "links": [
+        {
+          "label": "Vitamin D3 + K2",
+          "url": "https://shop.mercola.com/product/2390/1/calcium-with-vitamins-d3-k2-90-per-bottle-90-day-supply"
+        }
+      ]
+    },
+    {
+      "name": "Magnesium Pill",
+      "links": [
+        {
+          "label": "Magnesium Pill",
+          "url": "https://www.amazon.com/MagEnhance-Supplement-Magnesium-L-Threonate-Fibromyalgia-Magnesium/dp/B073WZ9SM3/ref=sr_1_3?crid=2Q1DNWIFUX3OJ&keywords=magenhance+best+magnesium+supplement&qid=1561762753&s=hpc&sprefix=Magenhan,aps,192&sr=1-3"
+        }
+      ]
+    },
+    {
+      "name": "Glucosamine",
+      "links": [
+        {
+          "label": "Glucosamine",
+          "url": "https://www.amazon.com/dp/B01GVJK3XW/?coliid=IX4PU3GM4JTVT&colid=3UHWCDYTWUYHI&psc=0&ref_=lv_ov_lig_dp_it"
+        }
+      ]
+    },
+    {
+      "name": "Liver Detox",
+      "links": [
+        {
+          "label": "Liver Detox",
+          "url": "https://www.amazon.com/dp/B00ZVFS09W/?coliid=I1M7982HC6FSEW&colid=1LZZU8VZRSY28&psc=0&ref_=lv_ov_lig_dp_it"
+        }
+      ]
+    },
+    {
+      "name": "Trace Minerals",
+      "links": [
+        {
+          "label": "Trace Minerals",
+          "url": "https://www.amazon.com/gp/product/B005MJTUEG?pf_rd_p=2edffb5d-036e-4cd0-bc77-99980e2d4856&pf_rd_r=3MGQ0RMK2ZQWBSM0D1DC"
+        }
+      ]
+    },
+    {
+      "name": "Celery Powder",
+      "links": [
+        {
+          "label": "Celery Powder",
+          "url": "https://www.amazon.com/Basik-Nutrition-Refresh-Celery-Powder/dp/B07RQ1CWYK/ref=sr_1_3?crid=11KTM53V353UL&keywords=basic+celery+juice+powder&qid=1561850235&s=hpc&sprefix=basic+celer,hpc,201&sr=1-3"
+        }
+      ]
+    },
+    {
+      "name": "B-Complex",
+      "links": [
+        {
+          "label": "B-Complex",
+          "url": "https://www.amazon.com/dp/B00DHTQNQ6/?coliid=I2Z13VD6ZDP6S9&colid=3HW3BQGTSSKGL&psc=1&ref_=lv_ov_lig_dp_it"
+        }
+      ]
+    },
+    {
+      "name": "Kidney Health",
+      "links": [
+        {
+          "label": "Kidney Health",
+          "url": "https://www.amazon.com/dp/B0776FL541/?coliid=I3MSXN3DPXHQ2N&colid=2QANVELY140B5&psc=1&ref_=lv_ov_lig_dp_it"
+        }
+      ]
+    },
+    {
+      "name": "Sore Muscle bath salts",
+      "links": [
+        {
+          "label": "Sore Muscle bath salts",
+          "url": "https://www.amazon.com/Soothing-Touch-Muscle-Salts-Peppermint/dp/B01N0B5T4V/ref=mp_s_a_1_6?dchild=1&keywords=soar+muscle+soak&qid=1588171541&sr=8-6"
+        }
+      ]
+    },
+    {
+      "name": "Moles Formula",
+      "links": [
+        {
+          "label": "Moles Formula",
+          "url": "https://www.amoils.com/mole-removal.html"
+        }
+      ]
+    },
+    {
+      "name": "Complete Detox (GI Remove)",
+      "links": [
+        {
+          "label": "Complete Detox (GI Remove)",
+          "url": "https://www.amazon.com/Longevity-Complete-Detox-PM-Relaxation/dp/B00X3DMRAW/ref=mp_s_a_1_5?dchild=1&keywords=complete+liver+detox&qid=1588171604&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Testboost",
+      "links": [
+        {
+          "label": "Testboost",
+          "url": "https://www.amazon.com/Medix-SCULPTnation-TestBoost-90-Capsules/dp/B089NNNDF2/ref=sr_1_1?crid=2L3AUOBIWDEF7&dchild=1&keywords=test+boost&qid=1603647626&sprefix=test+boo,aps,235&sr=8-1"
+        }
+      ]
+    },
+    {
+      "name": "Amino Tablet",
+      "links": [
+        {
+          "label": "Amino Tablet",
+          "url": "https://www.amazon.com/PerfectAmino-Essential-BodyHealth-Supplements-Utilization/dp/B00T55VPLE/ref=pd_bxgy_121_3/145-2485238-0396259?_encoding=UTF8&pd_rd_i=B00T55VPLE&pd_rd_r=799bf07b-4a07-11e9-9b9e-eb22b4afd935&pd_rd_w=amsWo&pd_rd_wg=mmDg6&pf_rd_p=a2006322-0bc0-4db9-a08e-d168c18ce6f0&pf_rd_r=WYTTD0VZHX7TG58EA9RN&refRID=WYTTD0VZHX7TG58EA9RN&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Cortisol Manager",
+      "links": [
+        {
+          "label": "Cortisol Manager",
+          "url": "https://www.amazon.com/dp/B002D2JYYG/?coliid=I3AKXPQZM86YH1&colid=C690PSV6VFOP&ref_=lv_ov_lig_dp_it&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin D3 + K2",
+      "links": [
+        {
+          "label": "Vitamin D3 + K2",
+          "url": "https://www.amazon.com/dp/B07B8788NW/?coliid=I3B64EFYID33UF&colid=3ECLYJYP3IY52&ref_=lv_ov_lig_dp_it&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Krill Oil",
+      "links": [
+        {
+          "label": "Krill Oil",
+          "url": "https://www.amazon.com/dp/B00IP1E3O0/?coliid=I3UI9GLP5LL701&colid=TYIEKHVOCWW&ref_=lv_ov_lig_dp_it&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Probiotic",
+      "links": [
+        {
+          "label": "Probiotic",
+          "url": "https://www.amazon.com/dp/B079H53D2B/?coliid=I2BCVQL2YZUJ1P&colid=2GMFS3EPWTFBS&psc=0&ref_=lv_ov_lig_dp_it"
+        }
+      ]
+    },
+    {
+      "name": "Vital Nutrients",
+      "links": [
+        {
+          "label": "Vital Nutrients",
+          "url": "https://www.amazon.com/dp/B000KYSCTC/?coliid=I2Y5A0YV9NX4FD&colid=2QBZ1NM9MR0K0&ref_=lv_ov_lig_dp_it&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Psyllium Husk",
+      "links": [
+        {
+          "label": "Psyllium Husk",
+          "url": "https://www.amazon.com/Premium-Psyllium-Husk-Capsules-Supplement/dp/B01BMQRQ3E/ref=sr_1_1_sspa?crid=32XY0ZDPZCOU2&keywords=physillium+husk+capsules&qid=1553152399&s=gateway&sprefix=physilli,aps,207&sr=8-1-spons&psc=1"
+        }
+      ]
+    },
+    {
+      "name": "New Liver Support",
+      "links": [
+        {
+          "label": "New Liver Support",
+          "url": "https://www.amazon.com/dp/B002MFR01S/?coliid=I15GU06F1P47AA&colid=1LZZU8VZRSY28&psc=1&ref_=lv_ov_lig_dp_it"
+        }
+      ]
+    },
+    {
+      "name": "Digestive Enzyme Temporary",
+      "links": [
+        {
+          "label": "Digestive Enzyme Temporary",
+          "url": "https://www.amazon.com/dp/B0094ULB8W/?coliid=I19OPBI68RXSSR&colid=24A4Q78M5BDSK&ref_=lv_ov_lig_dp_it&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Life Extension Only Trace Minerals",
+      "links": [
+        {
+          "label": "Life Extension Only Trace Minerals",
+          "url": "https://www.amazon.com/Life-Extension-Minerals-vegetarian-capsules/dp/B005MJTUEG/ref=sr_1_3?crid=3CFSUBV0OTL1Z&keywords=life+extension+only+trace+minerals&qid=1560905518&s=gateway&sprefix=black+seed+oil+capsules,aps,739&sr=8-3"
+        }
+      ]
+    },
+    {
+      "name": "COUNTRY LIFE Vegan K2",
+      "links": [
+        {
+          "label": "COUNTRY LIFE Vegan K2",
+          "url": "https://www.amazon.com/dp/B00J0JK0Z2/?coliid=I7I9FYCVD3PD3&colid=3ECLYJYP3IY52&psc=0&ref_=lv_ov_lig_dp_it"
+        }
+      ]
+    },
+    {
+      "name": "Thorne Multivitamin",
+      "links": [
+        {
+          "label": "Thorne Multivitamin",
+          "url": "https://www.amazon.com/dp/B01M5JLXQG/?coliid=I232TD05QW8T4B&colid=3KBY8ZASW9SM2&psc=0"
+        }
+      ]
+    },
+    {
+      "name": "Enzymedica, Digest Spectrum",
+      "links": [
+        {
+          "label": "Enzymedica, Digest Spectrum",
+          "url": "https://www.amazon.com/dp/B003V8TIOC/?coliid=IMRYKLQNKJLW7&colid=24A4Q78M5BDSK&psc=1&ref_=lv_ov_lig_dp_it"
+        }
+      ]
+    },
+    {
+      "name": "Life Extension High Potency Multivitamin",
+      "links": [
+        {
+          "label": "Life Extension High Potency Multivitamin",
+          "url": "https://www.amazon.com/Life-Extension-Multivitamin-Supplement-Capsules/dp/B075Z1LGTJ/ref=sr_1_12?crid=P2WE57GZ93VY&keywords=life+extension+multivitamin+and+mineral+supplement&qid=1573602567&sprefix=life+extension+mul,aps,896&sr=8-12"
+        }
+      ]
+    },
+    {
+      "name": "Lomatium Alcohol-Free Liquid Extract",
+      "links": [
+        {
+          "label": "Lomatium Alcohol-Free Liquid Extract",
+          "url": "https://www.amazon.com/dp/B06Y8N9BKN/?coliid=I172W63YXO0T12&colid=UWN7E7AVB8ZR&ref_=lv_ov_lig_dp_it&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Quercetin w/ Bromelain",
+      "links": [
+        {
+          "label": "Quercetin w/ Bromelain",
+          "url": "https://www.amazon.com/Quercetin-w-Bromelain-120-VegiCaps/dp/B009K715XU/ref=sr_1_12?crid=405JY2KZ2B2O&keywords=quercetin+bromelain&qid=1573624238&s=hpc&sprefix=quercetin+bro,hpc,585&sr=1-12"
+        }
+      ]
+    },
+    {
+      "name": "Spirulina",
+      "links": [
+        {
+          "label": "Spirulina",
+          "url": "https://www.amazon.com/Spirulina-Superfoods-Chlorophyll-Proteins-Non-Irradiated/dp/B01DPW5DC4/ref=sr_1_4?dchild=1&keywords=trader+joes+spirulina&qid=1597629812&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Spirulina",
+      "links": [
+        {
+          "label": "Spirulina",
+          "url": "https://www.amazon.com/Spirulina-Powder-Organic-Certified-Superfood/dp/B06XRZH2R1/ref=sr_1_7?crid=3UZE4W50EOPHG&dchild=1&keywords=spirulina&qid=1608225475&s=hpc&sprefix=spiru,hpc,259&sr=1-7"
+        }
+      ]
+    },
+    {
+      "name": "Pine bark extract",
+      "links": [
+        {
+          "label": "Pine bark extract",
+          "url": "https://www.amazon.com/NOW\u00ae-Pine-Bark-Extract-Caps/dp/B006OI33QU/ref=sr_1_10?dchild=1&keywords=pine+bark&qid=1597629640&sr=8-10"
+        }
+      ]
+    },
+    {
+      "name": "Grape Seed extract",
+      "links": [
+        {
+          "label": "Grape Seed extract",
+          "url": "https://www.amazon.com/Zazzee-Strength-Capsules-Polyphenols-Proanthocyanidins/dp/B01JX5KT8A/ref=sr_1_4?crid=GHTXB8U698KZ&dchild=1&keywords=grapeseed+extract&qid=1597630245&s=hpc&sprefix=grape+seed+,hpc,231&sr=1-4"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin B12",
+      "links": [
+        {
+          "label": "Vitamin B12",
+          "url": "https://www.amazon.com/Natures-Bounty-Supplement-Supports-Metabolism/dp/B00VX14ULK/ref=sr_1_8?dchild=1&keywords=b12&qid=1597630514&s=hpc&sr=1-8"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin B12",
+      "links": [
+        {
+          "label": "Vitamin B12",
+          "url": "https://www.amazon.com/Trader-Tongue-Dietary-Supplement-Tablets/dp/B00DC244T6/ref=sr_1_2?dchild=1&keywords=trader+joes+b12&qid=1606147072&s=hpc&sr=1-2"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin B12",
+      "links": [
+        {
+          "label": "Vitamin B12",
+          "url": "https://www.amazon.com/dp/B07N18PJLJ?pd_rd_i=B07N18PJLJ&pd_rd_w=PCDad&pf_rd_p=51cf0d17-50cf-4c89-b1a7-606703cfac11&pd_rd_wg=mGeqo&pf_rd_r=4FA2923JR5RZV6SV34BK&pd_rd_r=2a9e4fc5-dcf3-4142-9c35-1799f941857c"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin B12",
+      "links": [
+        {
+          "label": "Vitamin B12",
+          "url": "https://products.wholefoodsmarket.com/product/365-everyday-value-vitamin-b-complex-1610ed"
+        }
+      ]
+    },
+    {
+      "name": "Milk Thistle",
+      "links": [
+        {
+          "label": "Milk Thistle",
+          "url": "https://www.amazon.com/Ultra-High-Strength-Thistle-Capsules/dp/B07H7S7GX7/ref=sr_1_9?dchild=1&keywords=milk+thistle&qid=1597630641&s=hpc&sr=1-9"
+        }
+      ]
+    },
+    {
+      "name": "Vision Support",
+      "links": [
+        {
+          "label": "Vision Support",
+          "url": "https://www.goldbannernutrition.com/products/advanced-vision-support"
+        }
+      ]
+    },
+    {
+      "name": "GI Detox",
+      "links": [
+        {
+          "label": "GI Detox",
+          "url": "https://www.amazon.com/Longevity-Complete-Detox-PM-Relaxation/dp/B00X3DMRAW/ref=mp_s_a_1_5?dchild=1&keywords=complete+liver+detox&qid=1588171604&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Garden Of Life Whey Protein",
+      "links": [
+        {
+          "label": "Garden Of Life Whey Protein",
+          "url": "https://www.amazon.com/Garden-Life-Protein-Powder-Organic/dp/B074JK9ZV7/ref=sr_1_10?crid=1T78UCV3IJSU6&keywords=garden+of+life+organic+protein&qid=1663517336&sprefix=garden+of+life+organic+protein,aps,160&sr=8-10"
+        },
+        {
+          "label": "1",
+          "url": "https://www.amazon.com/Garden-Life-Packaging-Certified-Probiotics/dp/B007SYT7LO/ref=sr_1_5?crid=1T78UCV3IJSU6&keywords=garden+of+life+organic+protein&qid=1663517386&rdc=1&sprefix=garden+of+life+organic+protein,aps,160&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Leaky Gut Revive",
+      "links": [
+        {
+          "label": "Leaky Gut Revive",
+          "url": "https://www.amazon.com/Amy-Myers-Symptoms-Constipation-Irregularity/dp/B07FKTG2D3/ref=mp_s_a_1_3_mod_primary_sns?crid=3NSZNXD5LAW03&keywords=leaky+gut+revive&qid=1668018342&sbo=GLaw0Fx56FiNH/iZ+6XKiQ==&sprefix=leaky+gut,aps,246&sr=8-3"
+        }
+      ]
+    }
+  ],
+  "additional-guide": [
+    {
+      "name": "Air Conditioner Portable",
+      "links": [
+        {
+          "label": "Air Conditioner Portable",
+          "url": "https://a.co/d/04oUWqX5"
+        }
+      ]
+    },
+    {
+      "name": "Blue Light Glasses",
+      "links": [
+        {
+          "label": "Blue Light Glasses",
+          "url": "https://www.amazon.com/gp/aw/d/B09P2Z1YMV?psc=1&ref=ppx_pop_mob_b_asin_title"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin K Serum",
+      "links": [
+        {
+          "label": "Vitamin K Serum",
+          "url": "https://a.co/d/02zWE0no"
+        }
+      ]
+    },
+    {
+      "name": "Neck Pillow",
+      "links": [
+        {
+          "label": "Neck Pillow",
+          "url": "https://a.co/d/1iKM6up"
+        },
+        {
+          "label": "1",
+          "url": "https://www.amazon.com/Bespilow-Lightweight-Backpacking-alternative-inflatable/dp/B0CTDPCFZG/ref=pd_rhf_se_s_pd_sbs_rvi_d_sccl_2_5/138-8278832-7869819?pd_rd_w=dKmka&content-id=amzn1.sym.6640a844-ab24-4352-ac9b-78899e683a5e&pf_rd_p=6640a844-ab24-4352-ac9b-78899e683a5e&pf_rd_r=P8MQG84F69A3XY0WX4GH&pd_rd_wg=K3kCj&pd_rd_r=992483ad-4b8c-4ac5-bc03-8e9c376d4d6a&pd_rd_i=B0CTDPCFZG&th=1"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Bolster-Pillow-Bamboo-Oeko-TEX-Cover/dp/B08KH7GXGP/ref=sr_1_93?crid=2NOJ3IJ3YWZ45&keywords=balance+core+pillow&qid=1647538936&sprefix=balancecord+,aps,145&sr=8-93&th=1"
+        },
+        {
+          "label": "3",
+          "url": "https://www.amazon.com/Shoulder-Cervical-Traction-Alignment-Chiropractic/dp/B08C2G9GVW/ref=sr_1_24?crid=2NOJ3IJ3YWZ45&keywords=balance+core+pillow&qid=1647538902&sprefix=balancecord+,aps,145&sr=8-24&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Sleep Mask",
+      "links": [
+        {
+          "label": "Sleep Mask",
+          "url": "https://www.amazon.com/Manta-Max-Mask-Eyelashes-Breathable/dp/B09BQ3BFX5/ref=grr_2/143-9208757-0877845?pd_rd_w=0v9E7&pf_rd_p=57db0193-5fb4-49df-b518-e606af847be4&pf_rd_r=1VGDNY6SMT7JT1CPY8ZJ&pd_rd_r=6ab99c6c-7951-4fb8-926f-d683efe5636d&pd_rd_wg=UAKsJ&pd_rd_i=B09BQ3BFX5&psc=1"
+        }
+      ]
+    },
+    {
+      "name": "Straw Hat",
+      "links": [
+        {
+          "label": "Straw Hat",
+          "url": "https://www.amazon.com/San-Diego-Hat-Raffia-Natural/dp/B00E6SJ0A8/ref=sr_1_12?crid=2Y26BN0EXDVG2&keywords=straw+hat+men&qid=1666721172&qu=eyJxc2MiOiI3Ljg0IiwicXNhIjoiNy4xMSIsInFzcCI6IjYuNTUifQ==&sprefix=straw+hat+m,aps,337&sr=8-12"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Voyager-Tools-Double-Weaved-Shell/dp/B01IADNC8A/ref=mp_s_a_1_15?crid=6D7RA7REN9BE&keywords=big+straw+hat&qid=1644704713&sprefix=big+straw+hat,aps,132&sr=8-15"
+        },
+        {
+          "label": "3",
+          "url": "http://www.solheadwear.com/products.htm"
+        }
+      ]
+    },
+    {
+      "name": "Airbed Mattress Topper",
+      "links": [
+        {
+          "label": "Airbed Mattress Topper",
+          "url": "https://www.walmart.com/ip/Mainstays-7-Zone-Foam-Mattress-Topper-Queen/855308144"
+        }
+      ]
+    },
+    {
+      "name": "Airbed",
+      "links": [
+        {
+          "label": "Airbed",
+          "url": "https://www.amazon.com/gp/product/B07GX3F7F1/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1"
+        },
+        {
+          "label": "2",
+          "url": "https://www.homedepot.com/p/Intex-Queen-Ultra-Plush-Deluxe-Air-Mattress-with-Pump-and-Headboard-64447EP/311580997?source=shoppingads&locale=en-US"
+        },
+        {
+          "label": "3",
+          "url": "https://www.amazon.com/Intex-Dura-Beam-Queen-Sized-Comforting-Supportive/dp/B08H2HDCWV/ref=sr_1_4?crid=6OWOB4PQZI7O&keywords=intex+queen+air+mattress+with+built+in+pump&qid=1680657767&sprefix=intex+queen+qu,aps,146&sr=8-4&ufe=app_do:amzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840"
+        }
+      ]
+    },
+    {
+      "name": "IonBottles Water Ionizer",
+      "links": [
+        {
+          "label": "IonBottles Water Ionizer",
+          "url": "https://www.amazon.com/gp/aw/d/B0964C3JKW/ref=cm_cr_arp_mb_bdcrb_top?ie=UTF8"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/AlkaDrops-Purifier-3-5-10-5-Auto-Cleaning-Intelligent/dp/B0827S1K13/ref=mp_s_a_1_17?crid=2LMLX4IM4NVB7&keywords=water+purifier+ionizer&qid=1640381745&sprefix=water+purifier+ionizer,aps,93&sr=8-17"
+        }
+      ]
+    },
+    {
+      "name": "Molecular Hydrogen",
+      "links": [
+        {
+          "label": "Molecular Hydrogen",
+          "url": "https://www.amazon.com/Dr-Mercola-Molecular-Hydrogen-Supplement/dp/B08XJWRNK3/ref=pd_aw_fbt_img_2/143-9208757-0877845?pd_rd_w=WQz6K&pf_rd_p=0ac31943-e5c4-4aef-ab7b-6ab45d3ad9aa&pf_rd_r=XXJ0YCGTQDD390C29T6G&pd_rd_r=02f32027-6edd-4e93-8b0f-b63135d7a9a2&pd_rd_wg=PB7zP&pd_rd_i=B07ZPH99CQ&psc=1&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Humidifier",
+      "links": [
+        {
+          "label": "Humidifier",
+          "url": "https://www.amazon.com/LEVOIT-Humidifiers-Ultrasonic-Humidifier-Operation/dp/B07VZDXV2D/ref=mp_s_a_1_12?dchild=1&keywords=small+humidifier&pd_rd_r=5f0dc8f2-77bc-4c5a-9761-0ddbecc04f6f&pd_rd_w=MVTXy&pd_rd_wg=zxogp&pf_rd_p=ce028c81-ed8c-425a-8404-93bf425aa8ce&pf_rd_r=CNDXK07ATP487RZ1H799&qid=1634413718&sr=8-12"
+        }
+      ]
+    },
+    {
+      "name": "Berkey Water Filter",
+      "links": [
+        {
+          "label": "Berkey Water Filter",
+          "url": "https://www.amazon.com/Berkey-Stainless-Portable-included-Carrying/dp/B002YRPY94/ref=sr_1_2_sspa?crid=1R8HZFTLZO4SX&keywords=berkey+water+filter&qid=1551907822&s=gateway&sprefix=Berkey,aps,202&sr=8-2-spons&psc=1&smid=A11X99NTDQPUM7"
+        }
+      ]
+    },
+    {
+      "name": "Celtic Sea Salt",
+      "links": [
+        {
+          "label": "Celtic Sea Salt",
+          "url": "https://www.amazon.com/Celtic-Sea-Salt-Resealable-Paleo-Friendly/dp/B009NT3JD4/ref=sr_1_1_sspa?crid=15PK0ZDJT52G2&keywords=celtic+salt&qid=1552416854&s=gateway&sprefix=celtic+sea+salt,aps,317&sr=8-1-spons&psc=1"
+        }
+      ]
+    },
+    {
+      "name": "Toothpaste",
+      "links": [
+        {
+          "label": "Toothpaste",
+          "url": "https://www.amazon.com/Hello-Oral-Care-Antiplaque-Toothpaste/dp/B07HJWFL7C/ref=mp_s_a_1_4?dchild=1&keywords=fluoride+free+toothpaste&qid=1634413308&sr=8-4"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/dp/B000YDYWNE/ref=twister_B07KD3DW49?_encoding=UTF8&coliid=I29X0J7972R6II&colid=OBD3CEMMS8JJ&th=1"
+        },
+        {
+          "label": "3",
+          "url": "https://www.amazon.com/Sensodyne-Pronamel-Breath-Toothpaste-Sensitive/dp/B07YXG2ZFJ/ref=mp_s_a_1_16?dchild=1&keywords=best+toothpaste&qid=1633100277&rdc=1&sr=8-16"
+        }
+      ]
+    },
+    {
+      "name": "Waterpik",
+      "links": [
+        {
+          "label": "Waterpik",
+          "url": "https://www.amazon.com/Cordless-Portable-Irrigator-Telescopic-Waterproof/dp/B08J858JXQ/ref=mp_s_a_1_5?dchild=1&keywords=waterpik+travel+friendly+water+flosser&qid=1634075538&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Listerine Floss",
+      "links": [
+        {
+          "label": "Listerine Floss",
+          "url": "https://www.amazon.com/Listerine-Dental-Floss-Cool-Mint/dp/B010OV90YQ/ref=mp_s_a_1_5?dchild=1&keywords=listerine+dental+floss&qid=1634074750&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Mouthwash",
+      "links": [
+        {
+          "label": "Mouthwash",
+          "url": "https://www.amazon.com/Essential-Oxygen-Certified-Alcohol-Free-Peppermint/dp/B004AOLA3I/ref=mp_s_a_1_5?dchild=1&keywords=hydrogen+peroxide+mouthwash&qid=1634413804&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "BMI Scale",
+      "links": [
+        {
+          "label": "BMI Scale",
+          "url": "https://www.amazon.com/dp/B07GD8G4JB/?coliid=I11K32ZMAOBTD5&colid=Q5F3JRIEO4T8&psc=0"
+        }
+      ]
+    },
+    {
+      "name": "Hair Mineral Analysis Test",
+      "links": [
+        {
+          "label": "Hair Mineral Analysis Test",
+          "url": "https://www.evenbetternow.com/proddetail.asp?prod=hair_tissue_analysis"
+        }
+      ]
+    },
+    {
+      "name": "Sunscreen 50",
+      "links": [
+        {
+          "label": "Sunscreen 50",
+          "url": "https://www.amazon.com/All-Good-Butter-Stick-Sport/dp/B06XZ6DRS7/ref=sr_1_3?keywords=All+Good+Sport+Sunscreen+Butter+Stick,+SPF+50+&qid=1556651638&s=beauty&sr=1-3-catcorr&th=1"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/dp/B0052ULJBM?tag=ewgcosmeticsdatabase-20&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Shampoo",
+      "links": [
+        {
+          "label": "Shampoo",
+          "url": "https://a.co/d/065MdHde"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/gp/aw/d/B00J8VUH5U"
+        },
+        {
+          "label": "3",
+          "url": "https://a.co/d/cCQPP7W"
+        },
+        {
+          "label": "4",
+          "url": "https://www.amazon.com/Hair-Growth-Anti-Sulfate-Free-Prevention/dp/B07K1J61H8/ref=mp_s_a_1_5?crid=C77LOXQFRXCC&dchild=1&keywords=botanical+shampoo&qid=1633100515&sprefix=botanical+&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Conditioner",
+      "links": [
+        {
+          "label": "Conditioner",
+          "url": "https://a.co/d/0gmB5cjH"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/OGX-Conditioner-Sustainable-Ingredients-Strengthening/dp/B002KG4EJK/ref=sr_1_7?dchild=1&keywords=healthy+conditioner&qid=1620833847&sr=8-7"
+        },
+        {
+          "label": "3",
+          "url": "https://www.amazon.com/Awapuhi-Wild-Ginger-Keratin-Conditioner/dp/B0041IMXSO/ref=sr_1_8?dchild=1&keywords=healthy+hair+conditioner&qid=1620834036&sr=8-8"
+        },
+        {
+          "label": "4",
+          "url": "https://www.amazon.com/Desert-Essence-Fragrance-Free-Conditioner/dp/B0017QSW92/ref=mp_s_a_1_5?dchild=1&hasWorkingJavascript=1&keywords=Desert+Essence+Conditioner+Fragrance&qid=1594599550&sr=8-5"
+        },
+        {
+          "label": "5",
+          "url": "https://www.amazon.com/Anti-Hair-CONDITIONER-Lemongrass-Prevention-Developed/dp/B07K1X65VD/ref=mp_s_a_1_6?crid=1HYB81FSQLVDM&dchild=1&keywords=botanical+conditioner&qid=1633100992&sprefix=botanical+condi&sr=8-6"
+        }
+      ]
+    },
+    {
+      "name": "Hair Growth",
+      "links": [
+        {
+          "label": "Hair Growth",
+          "url": "https://www.amazon.com/dp/B08R5JRD82/ref=dp_iou_view_product_mobile?ie=UTF8&psc=1"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Fortero-Biotin-Gummy-Hair-Growth/dp/B09FVB2D74/ref=sr_1_5?crid=1Z4TOB0JGH1U8&keywords=fortero+shampoo+&+conditioner&qid=1656642850&sprefix=fortero+shampoo+&+conditioine,aps,134&sr=8-5&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Soap",
+      "links": [
+        {
+          "label": "Soap",
+          "url": "https://a.co/d/01ftcxJn"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Australian-Botanical-Soap-Goats-Natural/dp/B07M68CHV9/ref=mp_s_a_1_3?crid=1G2LAGJ5V6G39&dchild=1&keywords=botanical+soap&qid=1633101201&sprefix=botanical+&sr=8-3"
+        },
+        {
+          "label": "3",
+          "url": "https://www.amazon.com/Dr-Bronners-Pure-Castile-Unscented-Biodegradable/dp/B001F0RA8E/ref=mp_s_a_1_6?dchild=1&keywords=dr+bronners+soap&qid=1594599710&sr=8-6"
+        }
+      ]
+    },
+    {
+      "name": "Deodorant",
+      "links": [
+        {
+          "label": "Deodorant",
+          "url": "https://www.amazon.com/gp/aw/d/B0CVMXJ1SM?psc=1&ref=ppx_pop_mob_b_asin_title"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Oars-Alps-Allergen-Free-Aluminum-Free-Alcohol-Free/dp/B07TPN86Z4/ref=sxin_19_pa_sp_phone_search_thematic_sspa?cv_ct_cx=aluminum+free+deodorant+for+men&dchild=1&keywords=aluminum+free+deodarnt+for+men&pd_rd_i=B07TPN86Z4&pd_rd_r=0f022282-fff3-4c76-af4f-8040e4a30f99&pd_rd_w=0iTPH&pd_rd_wg=0KLc6&pf_rd_p=4eec65e4-7f81-416e-8c95-00036531013e&pf_rd_r=6T78FZ6TEZM75JDJ1VS7&qid=1633151196&sr=1-1-a73d1c8c-2fd2-4f19-aa41-2df022bcb241-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFaWDFXREk2RzRCQVQmZW5jcnlwdGVkSWQ9QTA5MDA5MTBUQjhPMEM4WUNSMjUmZW5jcnlwdGVkQWRJZD1BMDM3NjAxNDNPU1FNREs1R0RBUzAmd2lkZ2V0TmFtZT1zcF9waG9uZV9zZWFyY2hfdGhlbWF0aWMmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl"
+        }
+      ]
+    },
+    {
+      "name": "Breath Mints",
+      "links": [
+        {
+          "label": "Breath Mints",
+          "url": "https://www.amazon.com/Breath-Simply-Gum-Peppermint-Pieces/dp/B06Y193KGB/ref=mp_s_a_1_6?dchild=1&keywords=organic+healthy+mints&qid=1633151576&sr=8-6"
+        }
+      ]
+    },
+    {
+      "name": "Breath Spray",
+      "links": [
+        {
+          "label": "Breath Spray",
+          "url": "https://a.co/d/1JizySD"
+        }
+      ]
+    },
+    {
+      "name": "Ole Hendrickson Banna Bright Eye Cream",
+      "links": [
+        {
+          "label": "Ole Hendrickson Banna Bright Eye Cream",
+          "url": "https://www.amazon.com/Olehenriksen-Hydration-Moisturizer-Cream-Holiday/dp/B0BKH8DBN6"
+        },
+        {
+          "label": "2",
+          "url": "https://www.amazon.com/Ole-Henriksen-Banana-Bright-UNBOXED/dp/B0BW7V1QBL"
+        }
+      ]
+    },
+    {
+      "name": "Go Pure Youth Glow Eye Gel",
+      "links": [
+        {
+          "label": "Go Pure Youth Glow Eye Gel",
+          "url": "https://www.amazon.com/goPure-Eye-Gel-Hyaluronic-Puffiness/dp/B07HMNPJ94/ref=sr_1_33?crid=30SDLA48S8QVJ&keywords=organic+eye+formula+make+eye+circles+go+away&qid=1651163129&sprefix=organic+eye+formula+make+eye+circles+go+away,aps,135&sr=8-33"
+        }
+      ]
+    },
+    {
+      "name": "Earphones",
+      "links": [
+        {
+          "label": "Earphones",
+          "url": "https://a.co/d/04WXRAeo"
+        },
+        {
+          "label": "2",
+          "url": "https://us.amazon.com/Mercola-Headset-3-5mm-Louder-Clearer/dp/B0058DAHVQ"
+        },
+        {
+          "label": "3",
+          "url": "https://www.amazon.com/KINDEN-Radiation-Headphone-Earphoens-Microphone/dp/B081Q56T93/ref=sr_1_5?crid=1TKW5VQGW3KHY&keywords=Radiation+Free+Headphone&qid=1654214324&sprefix=radiation+free+headphone,aps,489&sr=8-5"
+        }
+      ]
+    },
+    {
+      "name": "Daily Planner",
+      "links": [
+        {
+          "label": "Daily Planner",
+          "url": "https://www.amazon.com/Roneky-Notepad-Notebook-Notepads-Supplies/dp/B0BSBVTHKY/ref=sr_1_104?crid=33HBWRX6EHVTS&keywords=yellow+mini+3x5+notepad&qid=1684602618&sprefix=yellow+mini+3x5+notepad,aps,158&sr=8-104&th=1"
+        }
+      ]
+    },
+    {
+      "name": "Big Journal",
+      "links": [
+        {
+          "label": "Big Journal",
+          "url": "https://www.amazon.com/gp/aw/d/B08373DMFZ?psc=1&ref=ppx_pop_mob_b_asin_title"
+        }
+      ]
+    },
+    {
+      "name": "Mini Journal",
+      "links": [
+        {
+          "label": "Mini Journal",
+          "url": "https://www.amazon.com/s?k=mini+pocket+journal+metal&crid=29XLCLQ0A76Q5&sprefix=mini+pocket+journal+metal,aps,111&ref=nb_sb_noss"
+        }
+      ]
+    },
+    {
+      "name": "Dust Mite Killer",
+      "links": [
+        {
+          "label": "Dust Mite Killer",
+          "url": "https://www.amazon.com/Mite-Killer-Spray-Premo-Guard/dp/B092815SDC?pd_rd_w=VISOb&content-id=amzn1.sym.ce9ca2c0-e6da-49bb-bfa9-8359902989e9&pf_rd_p=ce9ca2c0-e6da-49bb-bfa9-8359902989e9&pf_rd_r=7YHF59M3273KX6P0B2NW&pd_rd_wg=ANYEt&pd_rd_r=99ee0b82-5335-4bff-b3a2-b23268cfac07&pd_rd_i=B092815SDC&psc=1&ref_=pd_bap_m_rp_16_t"
+        }
+      ]
+    }
+  ],
+  "carpal-tunnel": [
+    {
+      "name": "Foam Block",
+      "links": [
+        {
+          "label": "Foam Block",
+          "url": "https://a.co/d/071Np1Qj"
+        }
+      ]
+    },
+    {
+      "name": "Lacrosse Ball",
+      "links": [
+        {
+          "label": "Lacrosse Ball",
+          "url": "https://a.co/d/00MsJUTH"
+        }
+      ]
+    }
+  ],
+  "mental": [
+    {
+      "name": "Legend Planner",
+      "links": [
+        {
+          "label": "Legend Planner",
+          "url": "https://www.amazon.com/Legend-Planner-Schedule-Premium-Debossed/dp/B09VGS57BF/ref=mp_s_a_1_6_sspa?adgrpid=108636604044&dib=eyJ2IjoiMSJ9.I632yHk1Xee1nfGAmA8eWyajuB4gSxnShG7n3SpCYfZwpHBtVXvCiWy_fyU6JoCnovbZqwVUpG7hul0cd5y5gLVsOzkkgumh743f7mWFmIruSpB9KIBY0KANAbSLs-5V1Qg0gT2M5zwPRFnO-zLkZhm1dOM7rPx8AnpRE6lf6QDi5ua5XbtxGvcaSIpt9_9LL3cm01LKsyCCSMJkP7L2fA.UP4s-Voi4ou0ZjcsuDljfvYH8amkJ5pPkjmHf8-By3M&dib_tag=se&hvadid=580808193352&hvdev=m&hvlocphy=9032179&hvnetw=g&hvqmt=b&hvrand=1218546475321795804&hvtargid=kwd-814936987424&hydadcr=23096_13496057&keywords=the+legend+planner&qid=1721146618&sr=8-6-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9waG9uZV9zZWFyY2hfbXRm&psc=1"
+        }
+      ]
+    }
+  ],
+  "hearing": [
+    {
+      "name": "Earplugs",
+      "links": [
+        {
+          "label": "Earplugs",
+          "url": "https://www.amazon.com/Fidelity-Reusable-Musicians-Reduction-Nightclub/dp/B0CKSZT9KG/ref=sr_1_57?crid=3PDCZAO3OS2VX&dib=eyJ2IjoiMSJ9.oQajIqIwgHWI6OnYB1GM_0XPxf6NnoA0tAr-Pj_k-8gKBI3BVBnSvw-itQ-jSzunhYDX9btM82MAp9z2RH35QNfVR7dYlIVFdTIkyYyeKwAfr959AXLkGxMQPBIUw3x566tjyTPaWcxj1IeGSR6q3ctnA97yywdqOBXoPu5JUgtdBuUgVXbc9Rihon0LsyeKeMbGe-m2SvdKSu1lQX0c_W4NbxitgBr_saHlRMzXo0HeV1IDfgmaksZn-l6y5CpBUlWKcujolQYeeJgoSAt0ohuOLX5Ubay4ntaH67w7aj4.wnmRoenTewde5_hzyMHbwF_RkR0Ii3Q4c1ftsDOg71A&dib_tag=se&keywords=best+earplugs&qid=1722018919&sprefix=best+earplug,aps,286&sr=8-57"
+        }
+      ]
+    },
+    {
+      "name": "Earmuffs",
+      "links": [
+        {
+          "label": "Earmuffs",
+          "url": "https://www.amazon.com/ProCase-Protection-Headphones-Adjustable-Professional/dp/B07MNZ7C1M/ref=sr_1_3?crid=3FA3BXBGKE5C1&dib=eyJ2IjoiMSJ9.x83aE_rWOnYV6uMPqlNmlYkQDJbLVI9C8_A3hUxbiROBRbv1Dj5vBnKP2Hlqh81aa1E5qz0LhdglvYFU6rGxXFnMqzFVB049kTW_1htr2CTpoAM55--4uj-k0UNRJw1S7s8HA6dZ9APJgrfo7-z6wZsQCKh5WNUape-x--Z1C9ZZnW7-MpvBi_hcr9u7ieQ2RwmdRlNJ37oB5j9x8NLYgaM8tRd8vDg128ErCjn3xC0.bHtcTI0ngIS_vXVk-rlbJh2KqtMzCxBmqUjdM1C5chI&dib_tag=se&keywords=sound+proof+headphones&qid=1722019089&sprefix=sound+proof+headphones,aps,138&sr=8-3&th=1"
+        }
+      ]
+    }
+  ],
+  "maybe-test": [
+    {
+      "name": "https://www.vitacost.com",
+      "links": [
+        {
+          "label": "https://www.vitacost.com",
+          "url": "https://www.vitacost.com/hair-conditioner-1"
+        }
+      ]
+    },
+    {
+      "name": "Dr Axe",
+      "links": [
+        {
+          "label": "Dr Axe",
+          "url": "https://store.draxe.com/"
+        }
+      ]
+    },
+    {
+      "name": "Dr Cowan",
+      "links": [
+        {
+          "label": "Dr Cowan",
+          "url": "https://www.amazon.com/Dr-Cowans-Garden-Low-Oxalate-Vegetable/dp/B075777QFH/ref=mp_s_a_1_4?dchild=1&keywords=mustard+greens+organic&qid=1619833817&sr=8-4"
+        }
+      ]
+    },
+    {
+      "name": "Hello Fresh",
+      "links": [
+        {
+          "label": "Hello Fresh",
+          "url": "https://www.hellofresh.com/plans?locale=en-US"
+        }
+      ]
+    },
+    {
+      "name": "MEBO",
+      "links": [
+        {
+          "label": "MEBO",
+          "url": "https://www.amazon.com/MEBO-Cream-Relief-Healing-Grams/dp/B071F7NX99/ref=asc_df_B071F7NX99/?tag=hyprod-20&linkCode=df0&hvadid=366315581199&hvpos=&hvnetw=g&hvrand=9109960694679472997&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9027211&hvtargid=pla-796840042759&psc=1&tag=&ref=&adgrpid=77003623420&hvpone=&hvptwo=&hvadid=366315581199&hvpos=&hvnetw=g&hvrand=9109960694679472997&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9027211&hvtargid=pla-796840042759"
+        }
+      ]
+    },
+    {
+      "name": "MEBO Supplement",
+      "links": [
+        {
+          "label": "MEBO Supplement",
+          "url": "https://www.amazon.com/MEBO-Life-REJUVENATE-SOFTGEL-Softgels/dp/B07JMZZ1BH/ref=mp_s_a_1_9?dchild=1&keywords=mebo&qid=1619043171&sr=8-9"
+        }
+      ]
+    }
+  ],
+  "potential": [
+    {
+      "name": "Oura Ring",
+      "links": [
+        {
+          "label": "Oura Ring",
+          "url": "https://ouraring.com/"
+        }
+      ]
+    },
+    {
+      "name": "Blue Light goggles",
+      "links": [
+        {
+          "label": "Blue Light goggles",
+          "url": "https://www.amazon.com/TrueDark-Sleep-Hacking-Fitovers-Protect/dp/B07GR84D4T/ref=sr_1_7?dchild=1&keywords=true+light+glasses&qid=1601323038&sr=8-7"
+        }
+      ]
+    },
+    {
+      "name": "Travel WiFi",
+      "links": [
+        {
+          "label": "Travel WiFi",
+          "url": "https://www.amazon.com/TP-Link-Wireless-Portable-Travel-Router/dp/B00TQEX8BO/ref=mp_s_a_1_3?dchild=1&keywords=Personal+mini+travel+wifi+router&qid=1622908861&sr=8-3"
+        }
+      ]
+    }
+  ]
+}
