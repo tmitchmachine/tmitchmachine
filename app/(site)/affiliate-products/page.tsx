@@ -1,3 +1,11 @@
+import { notFound } from "next/navigation";
+
+// Affiliate products page is commented out.
+export default function AffiliateProductsPage() {
+  notFound();
+}
+
+/*
 import type { ReactNode } from "react";
 import type { Metadata } from "next";
 import {
@@ -464,3 +472,5 @@ export default function AffiliateProductsPage() {
     </>
   );
 }
+
+*/
