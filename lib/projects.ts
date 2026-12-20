@@ -15,15 +15,15 @@ export const SITES: Site[] = [
 
 export const REPOS: Repo[] = [
   { name: "ironflowlive", commits: 2270, private: true },
-  { name: "heavenya", commits: 1944, private: true, apps: [{ label: "iOS", url: "https://apps.apple.com/us/app/heavenya-christian-fellowship/id1498340882" }, { label: "Android", url: "https://play.google.com/store/apps/details?id=com.faithful.heavenya" }] },
+  { name: "heavenya", commits: 1945, private: true, apps: [{ label: "iOS", url: "https://apps.apple.com/us/app/heavenya-christian-fellowship/id1498340882" }, { label: "Android", url: "https://play.google.com/store/apps/details?id=com.faithful.heavenya" }] },
   { name: "returnstateapp", commits: 640, private: true, website: "https://app.returnstate.com" },
   { name: "genplan", commits: 529, private: true, apps: [{ label: "iOS", url: "https://apps.apple.com/us/app/genplan/id6739147626" }, { label: "Android", url: "https://play.google.com/store/apps/details?id=org.heavenya.genplan" }] },
   { name: "heavenya_webapp_next", commits: 307, private: true, website: "https://heavenya.com" },
-  { name: "pinmia", commits: 230, private: true, website: "https://www.pinmia.com" },
+  { name: "pinmia", commits: 231, private: true, website: "https://www.pinmia.com" },
   { name: "newlivingstyle_promo", commits: 137, private: true, website: "https://promo.newlivingstyle.com" },
   { name: "newlivingstyle_admin", commits: 124, private: true, website: "https://admin.newlivingstyle.com" },
   { name: "heavenya_webapp_svelte", commits: 122, private: true, website: "https://events.heavenya.com" },
-  { name: "tmitchmachine", commits: 113, private: false, website: "https://tmitchmachine.com" },
+  { name: "tmitchmachine", commits: 114, private: false, website: "https://tmitchmachine.com" },
   { name: "teywin", commits: 101, private: true, website: "https://teywin.com" },
   { name: "genplan_old_2", commits: 76, private: false },
   { name: "rtt", commits: 75, private: true },
