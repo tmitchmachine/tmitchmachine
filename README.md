@@ -31,6 +31,10 @@ npm start
 
 To add or edit a page, change the matching `page.tsx` under `app/`. Navigation links live in `components/SiteHeader.tsx`.
 
+## Blog
+
+Posts live in `lib/blog.ts`, newest first. Add an entry at the top and deploy: it shows up on `/blog`, in the sitemap and in the RSS feed at `/rss.xml`, which Metricool reads.
+
 ## Projects page
 
 `lib/projects.ts` has two lists:

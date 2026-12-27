@@ -19,6 +19,7 @@ export const NAV_LINKS = [
   { href: "./projects", label: "06 : Projects" },
   { href: "./media", label: "07 : Media" },
   { href: "./music", label: "08 : Music" },
+  { href: "./blog", label: "09 : Blog" },
 ];
 
 type SubNavLink = { href: string; label: string; active?: boolean };
@@ -44,7 +45,10 @@ export function SiteBorders() {
 }
 
 export function SiteHeader({ variant }: { variant: "default" | "inverse" }) {
-  const subNav = SUB_NAV[usePathname()];
+  const pathname = usePathname();
+  const subNav = SUB_NAV[pathname];
+  // "./about" would resolve to /blog/about on nested pages like /blog/<slug>.
+  const isNested = pathname.lastIndexOf("/") > 0;
   return (
     <header>
       <nav className={`navbar  navbar-fixed-top navbar-${variant}`}>
@@ -65,7 +69,7 @@ export function SiteHeader({ variant }: { variant: "default" | "inverse" }) {
             <ul className="nav navbar-nav ">
               {NAV_LINKS.map((link) => (
                 <li key={link.href}>
-                  <a href={link.href} title="">
+                  <a href={isNested ? link.href.replace("./", "/") : link.href} title="">
                     {link.label}
                   </a>
                 </li>

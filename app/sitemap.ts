@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { POSTS } from "@/lib/blog";
 
 const BASE_URL = "https://tmitchmachine.com";
 
@@ -8,6 +9,8 @@ const PATHS = [
   "/contact",
   "/projects",
   "/media",
+  "/blog",
+  ...POSTS.map((post) => `/blog/${post.slug}`),
   "/deals",
   "/deals001",
   "/deals002",

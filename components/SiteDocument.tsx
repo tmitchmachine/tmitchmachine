@@ -3,6 +3,10 @@ import { Analytics } from "@vercel/analytics/next";
 import SiteScripts from "./SiteScripts";
 import { SiteBorders, SiteHeader } from "./SiteHeader";
 
+// Metricool web analytics tag for the tmitchmachine brand, exactly as Metricool
+// gives it. Metricool looks for it in the page HTML to verify the site.
+const METRICOOL_TAG = `function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"cb9b56b57f6740a206c77cd946023f93"})});`;
+
 export const siteMetadata: Metadata = {
   title: "T Mitch Machine",
   description:
@@ -41,6 +45,9 @@ export default function SiteDocument({
         {children}
         <SiteScripts init={init} />
         <Analytics />
+        {process.env.VERCEL_ENV === "production" && (
+          <script dangerouslySetInnerHTML={{ __html: METRICOOL_TAG }} />
+        )}
       </body>
     </html>
   );
